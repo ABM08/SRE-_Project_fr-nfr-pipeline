@@ -1,0 +1,8 @@
+{
+  "image_filename": "275_png.rf.f1fa1337493b37af061eac4b32c4ff22.png",
+  "original_text": "Household Library System\nI Add book\nHousehold Senter\nRetrieve\nbook 7\nStore user Extermal D8\n=\nAdmin\nGenerate report",
+  "cleaned_text": "Household Library System I Add book Household Senter Retrieve book 7 Store user Extermal D8 = Admin Generate report",
+  "predicted_label": "FR",
+  "explanation": "This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: \"Household Library System I Add book Household Senter Retrieve book 7 Store user Extermal D8 = Admin Generate report\". Suggested representation: actor → action → system response. Example derived FRs: \n- Actor gets notification\n- System sends alert\n- System logs the event",
+  "processed_at": "2025-11-16T17:37:07.123258Z"
+}

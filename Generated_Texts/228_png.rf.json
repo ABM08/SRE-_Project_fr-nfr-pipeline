@@ -1,0 +1,8 @@
+{
+  "image_filename": "228_png.rf.55c769edddaf5d2ff17c9eebb2d6108d.png",
+  "original_text": "Exam Marking System\nSubmit reviews sa neerenccccee\nSubmit Paper <<extends>>\nf ecinchde>>\nH <<inchide>> 0-0\" Review marks\n¥ ee\nVerify details\nSet grade boundaries\nTeacher . Student\n‘e<include>>\nf Mark paper Distribute papers \\\nMarker | >\nFlag cheating Release grades\nExam Board",
+  "cleaned_text": "Exam Marking System Submit reviews sa neerenccccee Submit Paper <<extends>> f ecinchde>> H <<inchide>> 0-0\" Review marks ¥ ee Verify details Set grade boundaries Teacher . Student ‘e<include>> f Mark paper Distribute papers \\ Marker | > Flag cheating Release grades Exam Board",
+  "predicted_label": "FR",
+  "explanation": "This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: \"Exam Marking System Submit reviews sa neerenccccee Submit Paper <<extends>> f ecinchde>> H <<inchide>> 0-0\" Review marks ¥ ee Verify details Set grade boundaries Teacher\". Suggested representation: actor → action → system response. Example derived FRs: \n- Actor gets notification\n- System sends alert\n- System logs the event",
+  "processed_at": "2025-11-16T17:36:59.765868Z"
+}

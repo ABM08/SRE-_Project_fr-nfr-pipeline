@@ -1,0 +1,6 @@
+pillow
+opencv-python
+pytesseract
+pandas
+numpy
+python-dotenv

@@ -1,0 +1,17 @@
+Original Text:
+O iY Admin Flight Reservation System Generate reporis Schedule flights Browse flights View details | oy 5 ia . Passenger
+
+Functional Requirements (FR):
+- Actor gets notification
+- System sends alert
+- System logs the event
+
+Non-Functional Requirements (NFR):
+- Notification delivered within 2 seconds
+- System handles 100 events per minute
+
+Generated Explanation:
+This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: "O iY Admin Flight Reservation System Generate reporis Schedule flights Browse flights View details | oy 5 ia". Suggested representation: actor → action → system response. Example derived FRs: 
+- Actor gets notification
+- System sends alert
+- System logs the event

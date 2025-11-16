@@ -1,0 +1,8 @@
+{
+  "image_filename": "133_png.rf.1a8195eaaf2f73179e548030961ad4ce.png",
+  "original_text": "Book set\ne Select concert inane\nUser ( ra > a\nAeneudes> Generate song list\n<cinghides>>\nBook tickets Tete eeeneeaeenee,\nTrrtecenerssececwasweeed Add payment details\n; “sc gcextendss>\n<centendp>4,\n4 Add donation\nRelease tivkets\nUpgrade tickets\nEvent\nOrganiser",
+  "cleaned_text": "Book set e Select concert inane User ( ra > a Aeneudes> Generate song list <cinghides>> Book tickets Tete eeeneeaeenee, Trrtecenerssececwasweeed Add payment details ; “sc gcextendss> <centendp>4, 4 Add donation Release tivkets Upgrade tickets Event Organiser",
+  "predicted_label": "NFR",
+  "explanation": "This requirement is classified as a Non-Functional Requirement (NFR). It specifies a quality or performance constraint rather than a specific behavior. Suggested targets to record: latency, throughput, reliability, and availability. Example derived NFRs: \n- Notification delivered within 2 seconds\n- System handles 100 events per minute",
+  "processed_at": "2025-11-16T17:36:54.260483Z"
+}

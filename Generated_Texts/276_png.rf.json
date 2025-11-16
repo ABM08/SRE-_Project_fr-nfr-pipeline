@@ -1,0 +1,8 @@
+{
+  "image_filename": "276_png.rf.bbdfc1b5020b87597e89e2b2e6bc488e.png",
+  "original_text": "Household Library System\nI Add book\nHousehold Senter\n> Retrieve book 7 |\n. External DB\na Store user\nCreate information\na room\nAdmin\nGenerate report\nDelete room",
+  "cleaned_text": "Household Library System I Add book Household Senter > Retrieve book 7 | . External DB a Store user Create information a room Admin Generate report Delete room",
+  "predicted_label": "FR",
+  "explanation": "This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: \"Household Library System I Add book Household Senter > Retrieve book 7 |\". Suggested representation: actor → action → system response. Example derived FRs: \n- Actor gets notification\n- System sends alert\n- System logs the event",
+  "processed_at": "2025-11-16T17:37:07.365349Z"
+}

@@ -1,0 +1,16 @@
+Original Text:
+Hotel Reservation System Generate reports L. Manage booking . O << "Reextendo> Hotel Admin “**+-{Upgrade room Customer Comm)
+
+Functional Requirements (FR):
+- Actor gets notification
+- System sends alert
+- System logs the event
+
+Non-Functional Requirements (NFR):
+- Notification delivered within 2 seconds
+- System handles 100 events per minute
+
+Generated Explanation:
+This requirement is classified as a Non-Functional Requirement (NFR). It specifies a quality or performance constraint rather than a specific behavior. Suggested targets to record: latency, throughput, reliability, and availability. Example derived NFRs: 
+- Notification delivered within 2 seconds
+- System handles 100 events per minute

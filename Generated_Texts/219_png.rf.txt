@@ -1,0 +1,17 @@
+Original Text:
+Exam Marking System Submit review Mee. Submit paper Zeextends>: f ecinchde>> i <dinchiderm veer" Review marks Verify details ) . Set grade boundaries ) . Teacher . Student 4 ‘e<include>> f Mark paper Distribute papers \ Marker | > Flag cheating Release grades Exam Board
+
+Functional Requirements (FR):
+- Actor gets notification
+- System sends alert
+- System logs the event
+
+Non-Functional Requirements (NFR):
+- Notification delivered within 2 seconds
+- System handles 100 events per minute
+
+Generated Explanation:
+This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: "Exam Marking System Submit review Mee". Suggested representation: actor → action → system response. Example derived FRs: 
+- Actor gets notification
+- System sends alert
+- System logs the event

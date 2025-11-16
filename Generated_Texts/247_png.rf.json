@@ -1,0 +1,8 @@
+{
+  "image_filename": "247_png.rf.f0195d5c9dfbda4615dc32d8faad6dce.png",
+  "original_text": "O\nAdmin\nFlight Reservation System\nGenerate\nreporis\nSchedule flights\nBrowse flights\nView details\nPa\nPassenger",
+  "cleaned_text": "O Admin Flight Reservation System Generate reporis Schedule flights Browse flights View details Pa Passenger",
+  "predicted_label": "FR",
+  "explanation": "This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: \"O Admin Flight Reservation System Generate reporis Schedule flights Browse flights View details Pa Passenger\". Suggested representation: actor → action → system response. Example derived FRs: \n- Actor gets notification\n- System sends alert\n- System logs the event",
+  "processed_at": "2025-11-16T17:37:03.187225Z"
+}

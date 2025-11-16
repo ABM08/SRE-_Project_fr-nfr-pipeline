@@ -1,0 +1,8 @@
+{
+  "image_filename": "261_png.rf.a2a37bae2a4de427ffe1578dc1f9b17f.png",
+  "original_text": "Home Security System\nInstall new\ncameras\nReceive alerts\nO ©\na Remove camera >\n| Dispatch\nHomeowner responses Emergency services\nActivate camera\n7 Alert personnel\n<<extends>>,.-*\"\nContact police }*”” i\n/<sincludes>>\nDeter\nintruders Detect threats\nSecurity system",
+  "cleaned_text": "Home Security System Install new cameras Receive alerts O © a Remove camera > | Dispatch Homeowner responses Emergency services Activate camera 7 Alert personnel <<extends>>,.-*\" Contact police }*”” i /<sincludes>> Deter intruders Detect threats Security system",
+  "predicted_label": "FR",
+  "explanation": "This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: \"Home Security System Install new cameras Receive alerts O © a Remove camera > | Dispatch Homeowner responses Emergency services Activate camera 7 Alert personnel <<extends>>,\". Suggested representation: actor → action → system response. Example derived FRs: \n- Actor gets notification\n- System sends alert\n- System logs the event",
+  "processed_at": "2025-11-16T17:37:05.260114Z"
+}

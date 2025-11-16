@@ -1,0 +1,8 @@
+{
+  "image_filename": "237_png.rf.e69253dc8215d6834db28b7531408419.png",
+  "original_text": "Course Registration System\nStudent | <cincludes>> __.-y|_ Velify student details\n°\nAdd courses\nDrop course\nAdmin >\nFone Programme\nRemove courses\nSet programme Distribute timetables",
+  "cleaned_text": "Course Registration System Student | <cincludes>> __.-y|_ Velify student details ° Add courses Drop course Admin > Fone Programme Remove courses Set programme Distribute timetables",
+  "predicted_label": "NFR",
+  "explanation": "This requirement is classified as a Non-Functional Requirement (NFR). It specifies a quality or performance constraint rather than a specific behavior. Suggested targets to record: latency, throughput, reliability, and availability. Example derived NFRs: \n- Notification delivered within 2 seconds\n- System handles 100 events per minute",
+  "processed_at": "2025-11-16T17:37:00.515044Z"
+}

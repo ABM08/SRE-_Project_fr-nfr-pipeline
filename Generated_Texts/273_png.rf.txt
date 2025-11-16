@@ -1,0 +1,17 @@
+Original Text:
+Household Library System Add book Household Senter > Retrieve book 7 i Store user Extermal D8 = Admin Generate report
+
+Functional Requirements (FR):
+- Actor gets notification
+- System sends alert
+- System logs the event
+
+Non-Functional Requirements (NFR):
+- Notification delivered within 2 seconds
+- System handles 100 events per minute
+
+Generated Explanation:
+This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: "Household Library System Add book Household Senter > Retrieve book 7 i Store user Extermal D8 = Admin Generate report". Suggested representation: actor → action → system response. Example derived FRs: 
+- Actor gets notification
+- System sends alert
+- System logs the event

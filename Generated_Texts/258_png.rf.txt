@@ -1,0 +1,17 @@
+Original Text:
+Home Security System Install new cameras Receive alerts O © a Remove camera > | Dispatch Homeowner responses Emergency services Activate camera 7 Alert personnel <<extends>3-" 7 Contact police }*”” i /<sincludes>> Deter intruders Detect threats Security system
+
+Functional Requirements (FR):
+- Actor gets notification
+- System sends alert
+- System logs the event
+
+Non-Functional Requirements (NFR):
+- Notification delivered within 2 seconds
+- System handles 100 events per minute
+
+Generated Explanation:
+This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: "Home Security System Install new cameras Receive alerts O © a Remove camera > | Dispatch Homeowner responses Emergency services Activate camera 7 Alert personnel <<extends>3-" 7 Contact police }*”” i /<sincludes>> Deter intruders Detect threats Security system". Suggested representation: actor → action → system response. Example derived FRs: 
+- Actor gets notification
+- System sends alert
+- System logs the event
