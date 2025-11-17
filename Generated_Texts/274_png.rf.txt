@@ -1,17 +1,71 @@
-Original Text:
-Household Library System I Add book Household member NS] > Retrieve book 7 i Store user Extermal D8 =< Admin Generate report
+Original Lines (OCR):
+Household Library System
+t a Nene 1 | Add book
+Household id
+Retrieve book. at |
+Admin os \ rin a Store user External E DB [)
+Generate report report
 
-Functional Requirements (FR):
-- Actor gets notification
-- System sends alert
-- System logs the event
+Corrected Lines (after spell/fuzzy correction):
+Household Library System
+t a Nene 1 | Add book
+Household id
+Retrieve book. at |
+Admin os \ rin a Store user External E DB [)
+Generate report report
 
-Non-Functional Requirements (NFR):
-- Notification delivered within 2 seconds
-- System handles 100 events per minute
+Functional Requirements (FR) [from corrected text]:
+- Household Library System
+- t a Nene 1 | Add book
+- Retrieve book. at |
+- Admin os \ rin a Store user External E DB [)
+- Generate report report
 
-Generated Explanation:
-This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: "Household Library System I Add book Household member NS] > Retrieve book 7 i Store user Extermal D8 =< Admin Generate report". Suggested representation: actor → action → system response. Example derived FRs: 
-- Actor gets notification
-- System sends alert
-- System logs the event
+Non-Functional Requirements (NFR) [from corrected text]:
+- Household id
+
+Corrections detail (original -> corrected) and reasons:
+ORIG: Household Library System
+CORR: Household Library System
+  token: 'Household' -> 'Household' changed=False reasons=['in_dictionary_after_map']
+  token: 'Library' -> 'Library' changed=False reasons=['in_dictionary_after_map']
+  token: 'System' -> 'System' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: t a Nene 1 | Add book
+CORR: t a Nene 1 | Add book
+  token: 't' -> 't' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'Nene' -> 'Nene' changed=False reasons=['best_candidate:sene', 'best_score:0.450', 'orig_score:0.612']
+  token: '1' -> '1' changed=False reasons=['not_word']
+  token: 'Add' -> 'Add' changed=False reasons=['in_dictionary_after_map']
+  token: 'book' -> 'book' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: Household id
+CORR: Household id
+  token: 'Household' -> 'Household' changed=False reasons=['in_dictionary_after_map']
+  token: 'id' -> 'id' changed=False reasons=['too_short']
+
+ORIG: Retrieve book. at |
+CORR: Retrieve book. at |
+  token: 'Retrieve' -> 'Retrieve' changed=False reasons=['in_dictionary_after_map']
+  token: 'book' -> 'book' changed=False reasons=['in_dictionary_after_map']
+  token: 'at' -> 'at' changed=False reasons=['too_short']
+
+ORIG: Admin os \ rin a Store user External E DB [)
+CORR: Admin os \ rin a Store user External E DB [)
+  token: 'Admin' -> 'Admin' changed=False reasons=['best_candidate:amin', 'best_score:0.533', 'orig_score:0.628']
+  token: 'os' -> 'os' changed=False reasons=['too_short']
+  token: 'rin' -> 'rin' changed=False reasons=['best_candidate:ruin', 'best_score:0.514', 'orig_score:0.600']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'Store' -> 'Store' changed=False reasons=['in_dictionary_after_map']
+  token: 'user' -> 'user' changed=False reasons=['in_dictionary_after_map']
+  token: 'External' -> 'External' changed=False reasons=['in_dictionary_after_map']
+  token: 'E' -> 'E' changed=False reasons=['too_short']
+  token: 'DB' -> 'DB' changed=False reasons=['too_short']
+
+ORIG: Generate report report
+CORR: Generate report report
+  token: 'Generate' -> 'Generate' changed=False reasons=['in_dictionary_after_map']
+  token: 'report' -> 'report' changed=False reasons=['in_dictionary_after_map']
+  token: 'report' -> 'report' changed=False reasons=['in_dictionary_after_map']
+

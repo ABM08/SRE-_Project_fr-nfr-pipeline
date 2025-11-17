@@ -1,8 +1,615 @@
 {
-  "image_filename": "240_png.rf.e017b493214927e465ee9eec22e875e5.png",
-  "original_text": "Course Registration System\nStudent | <cincludes>> sy Verify student details\n“\nAdd courses\nDrop course\nAdmin >\nFone Programme\nRemove courses\nSet programme Distribute timetables",
-  "cleaned_text": "Course Registration System Student | <cincludes>> sy Verify student details “ Add courses Drop course Admin > Fone Programme Remove courses Set programme Distribute timetables",
-  "predicted_label": "NFR",
-  "explanation": "This requirement is classified as a Non-Functional Requirement (NFR). It specifies a quality or performance constraint rather than a specific behavior. Suggested targets to record: latency, throughput, reliability, and availability. Example derived NFRs: \n- Notification delivered within 2 seconds\n- System handles 100 events per minute",
-  "processed_at": "2025-11-16T17:37:01.263850Z"
+  "image": "240_png.rf.e017b493214927e465ee9eec22e875e5.png",
+  "lines": [
+    {
+      "original_text": "9 fe",
+      "corrected_text": "9 fe",
+      "conf": 70,
+      "left": 1303,
+      "top": 97,
+      "width": 18,
+      "height": 15,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "9",
+          "9",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "fe",
+          "fe",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "=|",
+      "corrected_text": "=|",
+      "conf": 31,
+      "left": 1303,
+      "top": 126,
+      "width": 14,
+      "height": 19,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": []
+    },
+    {
+      "original_text": "o",
+      "corrected_text": "o",
+      "conf": 67,
+      "left": 1303,
+      "top": 158,
+      "width": 14,
+      "height": 11,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "o",
+          "o",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "o",
+      "corrected_text": "o",
+      "conf": 56,
+      "left": 419,
+      "top": 189,
+      "width": 19,
+      "height": 13,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "o",
+          "o",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "3 eo =) ° s & = =",
+      "corrected_text": "3 eo =) ° s & = =",
+      "conf": 58,
+      "left": 415,
+      "top": 230,
+      "width": 906,
+      "height": 36,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "3",
+          "3",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "eo",
+          "eo",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "s",
+          "s",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "3 3 o 8 pa 8 3",
+      "corrected_text": "3 3 o 8 pa 8 3",
+      "conf": 60,
+      "left": 419,
+      "top": 276,
+      "width": 898,
+      "height": 32,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "3",
+          "3",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "3",
+          "3",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "o",
+          "o",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "8",
+          "8",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "pa",
+          "pa",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "8",
+          "8",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "3",
+          "3",
+          false,
+          [
+            "not_word"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "° 8 © 5 © o",
+      "corrected_text": "° 8 © 5 © o",
+      "conf": 65,
+      "left": 419,
+      "top": 332,
+      "width": 902,
+      "height": 18,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "8",
+          "8",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "5",
+          "5",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "o",
+          "o",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "g g",
+      "corrected_text": "g g",
+      "conf": 53,
+      "left": 1187,
+      "top": 363,
+      "width": 130,
+      "height": 18,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "g",
+          "g",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "g",
+          "g",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "ae A",
+      "corrected_text": "ae A",
+      "conf": 46,
+      "left": 1030,
+      "top": 435,
+      "width": 12,
+      "height": 28,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "ae",
+          "ae",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "A",
+          "A",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "MOE 2",
+      "corrected_text": "MOE 2",
+      "conf": 48,
+      "left": 1051,
+      "top": 477,
+      "width": 76,
+      "height": 25,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "MOE",
+          "MOE",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "2",
+          "2",
+          false,
+          [
+            "not_word"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "%",
+      "corrected_text": "%",
+      "conf": 33,
+      "left": 1097,
+      "top": 595,
+      "width": 11,
+      "height": 16,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": []
+    },
+    {
+      "original_text": "9",
+      "corrected_text": "9",
+      "conf": 54,
+      "left": 419,
+      "top": 644,
+      "width": 19,
+      "height": 19,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "9",
+          "9",
+          false,
+          [
+            "not_word"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "= 0 > a < 3.",
+      "corrected_text": "= 0 > a < 3.",
+      "conf": 70,
+      "left": 419,
+      "top": 682,
+      "width": 710,
+      "height": 24,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "0",
+          "0",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "3",
+          "3",
+          false,
+          [
+            "not_word"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "5 © 2 g 8 6 =",
+      "corrected_text": "5 © 2 g 8 6 =",
+      "conf": 68,
+      "left": 419,
+      "top": 717,
+      "width": 710,
+      "height": 23,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "5",
+          "5",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "2",
+          "2",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "g",
+          "g",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "8",
+          "8",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "6",
+          "6",
+          false,
+          [
+            "not_word"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "2 B = © g",
+      "corrected_text": "2 B = © g",
+      "conf": 73,
+      "left": 419,
+      "top": 756,
+      "width": 706,
+      "height": 23,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "2",
+          "2",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "B",
+          "B",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "g",
+          "g",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "o S 8 =",
+      "corrected_text": "o S 8 =",
+      "conf": 67,
+      "left": 419,
+      "top": 792,
+      "width": 710,
+      "height": 36,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "o",
+          "o",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "S",
+          "S",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "8",
+          "8",
+          false,
+          [
+            "not_word"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "o g a a",
+      "corrected_text": "o g a a",
+      "conf": 51,
+      "left": 419,
+      "top": 840,
+      "width": 710,
+      "height": 20,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "o",
+          "o",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "g",
+          "g",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    }
+  ],
+  "fr_list": [],
+  "nfr_list": [
+    "9 fe",
+    "=|",
+    "o",
+    "o",
+    "3 eo =) ° s & = =",
+    "3 3 o 8 pa 8 3",
+    "° 8 © 5 © o",
+    "g g",
+    "ae A",
+    "MOE 2",
+    "%",
+    "9",
+    "= 0 > a < 3.",
+    "5 © 2 g 8 6 =",
+    "2 B = © g",
+    "o S 8 =",
+    "o g a a"
+  ],
+  "processed_at": "2025-11-17T09:12:25.014998Z"
 }

@@ -1,17 +1,106 @@
-Original Text:
-Exam Marking System Submit review Mee. Submit paper Zeextends>: f ecinchde>> i <dinchiderm veer" Review marks Verify details ) . Set grade boundaries ) . Teacher . Student 4 ‘e<include>> f Mark paper Distribute papers \ Marker | > Flag cheating Release grades Exam Board
+Original Lines (OCR):
+Exam Marking System
+Submit paper
+: :
+edinclude>> Review marks
+a Verify details Sei grade boundaries
+Teacher cn x Student Stu de
+\eaincludes>
+Marker Va a i x. Mark paper ‘ Distribute papers \ \
+Flag cheating Release grades
+Exam => Board Boa
 
-Functional Requirements (FR):
-- Actor gets notification
-- System sends alert
-- System logs the event
+Corrected Lines (after spell/fuzzy correction):
+Exam Marking System
+Submit paper
+: :
+edinclude>> Review marks
+a Verify details Sei grade boundaries
+Teacher cn x Student Stu de
+\eaincludes>
+Marker Va a i x. Mark paper ‘ Distribute papers \ \
+Flag cheating Release grades
+Exam => Board Boa
 
-Non-Functional Requirements (NFR):
-- Notification delivered within 2 seconds
-- System handles 100 events per minute
+Functional Requirements (FR) [from corrected text]:
+- Exam Marking System
+- Submit paper
+- edinclude>> Review marks
 
-Generated Explanation:
-This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: "Exam Marking System Submit review Mee". Suggested representation: actor → action → system response. Example derived FRs: 
-- Actor gets notification
-- System sends alert
-- System logs the event
+Non-Functional Requirements (NFR) [from corrected text]:
+- : :
+- a Verify details Sei grade boundaries
+- Teacher cn x Student Stu de
+- \eaincludes>
+- Marker Va a i x. Mark paper ‘ Distribute papers \ \
+- Flag cheating Release grades
+- Exam => Board Boa
+
+Corrections detail (original -> corrected) and reasons:
+ORIG: Exam Marking System
+CORR: Exam Marking System
+  token: 'Exam' -> 'Exam' changed=False reasons=['in_dictionary_after_map']
+  token: 'Marking' -> 'Marking' changed=False reasons=['in_dictionary_after_map']
+  token: 'System' -> 'System' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: Submit paper
+CORR: Submit paper
+  token: 'Submit' -> 'Submit' changed=False reasons=['in_dictionary_after_map']
+  token: 'paper' -> 'paper' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: : :
+CORR: : :
+
+ORIG: edinclude>> Review marks
+CORR: edinclude>> Review marks
+  token: 'edinclude' -> 'edinclude' changed=False reasons=['best_candidate:include', 'best_score:0.575', 'orig_score:0.609']
+  token: 'Review' -> 'Review' changed=False reasons=['in_dictionary_after_map']
+  token: 'marks' -> 'marks' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: a Verify details Sei grade boundaries
+CORR: a Verify details Sei grade boundaries
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'Verify' -> 'Verify' changed=False reasons=['in_dictionary_after_map']
+  token: 'details' -> 'details' changed=False reasons=['in_dictionary_after_map']
+  token: 'Sei' -> 'Sei' changed=False reasons=['best_candidate:semi', 'best_score:0.514', 'orig_score:0.628']
+  token: 'grade' -> 'grade' changed=False reasons=['in_dictionary_after_map']
+  token: 'boundaries' -> 'boundaries' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: Teacher cn x Student Stu de
+CORR: Teacher cn x Student Stu de
+  token: 'Teacher' -> 'Teacher' changed=False reasons=['in_dictionary_after_map']
+  token: 'cn' -> 'cn' changed=False reasons=['too_short']
+  token: 'x' -> 'x' changed=False reasons=['too_short']
+  token: 'Student' -> 'Student' changed=False reasons=['in_dictionary_after_map']
+  token: 'Stu' -> 'Stu' changed=False reasons=['in_dictionary_after_map']
+  token: 'de' -> 'de' changed=False reasons=['too_short']
+
+ORIG: \eaincludes>
+CORR: \eaincludes>
+  token: 'eaincludes' -> 'eaincludes' changed=False reasons=['best_candidate:includes', 'best_score:0.533', 'orig_score:0.625']
+
+ORIG: Marker Va a i x. Mark paper ‘ Distribute papers \ \
+CORR: Marker Va a i x. Mark paper ‘ Distribute papers \ \
+  token: 'Marker' -> 'Marker' changed=False reasons=['in_dictionary_after_map']
+  token: 'Va' -> 'Va' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'i' -> 'i' changed=False reasons=['too_short']
+  token: 'x' -> 'x' changed=False reasons=['too_short']
+  token: 'Mark' -> 'Mark' changed=False reasons=['in_dictionary_after_map']
+  token: 'paper' -> 'paper' changed=False reasons=['in_dictionary_after_map']
+  token: 'Distribute' -> 'Distribute' changed=False reasons=['in_dictionary_after_map']
+  token: 'papers' -> 'papers' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: Flag cheating Release grades
+CORR: Flag cheating Release grades
+  token: 'Flag' -> 'Flag' changed=False reasons=['in_dictionary_after_map']
+  token: 'cheating' -> 'cheating' changed=False reasons=['in_dictionary_after_map']
+  token: 'Release' -> 'Release' changed=False reasons=['in_dictionary_after_map']
+  token: 'grades' -> 'grades' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: Exam => Board Boa
+CORR: Exam => Board Boa
+  token: 'Exam' -> 'Exam' changed=False reasons=['in_dictionary_after_map']
+  token: 'Board' -> 'Board' changed=False reasons=['in_dictionary_after_map']
+  token: 'Boa' -> 'Boa' changed=False reasons=['in_dictionary_after_map']
+

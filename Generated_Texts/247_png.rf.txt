@@ -1,17 +1,163 @@
-Original Text:
-O Admin Flight Reservation System Generate reporis Schedule flights Browse flights View details Pa Passenger
+Original Lines (OCR):
+na
+O 7" ra 2 = ® =
+= © 2
+Cee] =
+Ss
+L 4
+= 3
+Do roe
+a
+© o oo GQ)
+2 ao
+w Oo ee oO
+mr
+a oD
+a
+D
+=
+=
+I =" cy.
+3, >a at
 
-Functional Requirements (FR):
-- Actor gets notification
-- System sends alert
-- System logs the event
+Corrected Lines (after spell/fuzzy correction):
+na
+O 7" ra 2 = ® =
+= © 2
+Cee] =
+Ss
+L 4
+= 3
+Do roe
+a
+© o oo GQ)
+2 ao
+w Oo ee oO
+mr
+a oD
+a
+D
+=
+=
+I =" cy.
+3, >a at
 
-Non-Functional Requirements (NFR):
-- Notification delivered within 2 seconds
-- System handles 100 events per minute
+Functional Requirements (FR) [from corrected text]:
+(none detected)
 
-Generated Explanation:
-This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: "O Admin Flight Reservation System Generate reporis Schedule flights Browse flights View details Pa Passenger". Suggested representation: actor → action → system response. Example derived FRs: 
-- Actor gets notification
-- System sends alert
-- System logs the event
+Non-Functional Requirements (NFR) [from corrected text]:
+- na
+- O 7" ra 2 = ® =
+- = © 2
+- Cee] =
+- Ss
+- L 4
+- = 3
+- Do roe
+- a
+- © o oo GQ)
+- 2 ao
+- w Oo ee oO
+- mr
+- a oD
+- a
+- D
+- =
+- =
+- I =" cy.
+- 3, >a at
+
+Corrections detail (original -> corrected) and reasons:
+ORIG: na
+CORR: na
+  token: 'na' -> 'na' changed=False reasons=['too_short']
+
+ORIG: O 7" ra 2 = ® =
+CORR: O 7" ra 2 = ® =
+  token: 'O' -> 'O' changed=False reasons=['too_short']
+  token: '7' -> '7' changed=False reasons=['not_word']
+  token: 'ra' -> 'ra' changed=False reasons=['too_short']
+  token: '2' -> '2' changed=False reasons=['not_word']
+
+ORIG: = © 2
+CORR: = © 2
+  token: '2' -> '2' changed=False reasons=['not_word']
+
+ORIG: Cee] =
+CORR: Cee] =
+  token: 'Cee' -> 'Cee' changed=False reasons=['best_candidate:cree', 'best_score:0.514', 'orig_score:0.603']
+
+ORIG: Ss
+CORR: Ss
+  token: 'Ss' -> 'Ss' changed=False reasons=['too_short']
+
+ORIG: L 4
+CORR: L 4
+  token: 'L' -> 'L' changed=False reasons=['too_short']
+  token: '4' -> '4' changed=False reasons=['not_word']
+
+ORIG: = 3
+CORR: = 3
+  token: '3' -> '3' changed=False reasons=['not_word']
+
+ORIG: Do roe
+CORR: Do roe
+  token: 'Do' -> 'Do' changed=False reasons=['too_short']
+  token: 'roe' -> 'roe' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: a
+CORR: a
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+
+ORIG: © o oo GQ)
+CORR: © o oo GQ)
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+  token: 'oo' -> 'oo' changed=False reasons=['too_short']
+  token: 'GQ' -> 'GQ' changed=False reasons=['too_short']
+
+ORIG: 2 ao
+CORR: 2 ao
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: 'ao' -> 'ao' changed=False reasons=['too_short']
+
+ORIG: w Oo ee oO
+CORR: w Oo ee oO
+  token: 'w' -> 'w' changed=False reasons=['too_short']
+  token: 'Oo' -> 'Oo' changed=False reasons=['too_short']
+  token: 'ee' -> 'ee' changed=False reasons=['too_short']
+  token: 'oO' -> 'oO' changed=False reasons=['too_short']
+
+ORIG: mr
+CORR: mr
+  token: 'mr' -> 'mr' changed=False reasons=['too_short']
+
+ORIG: a oD
+CORR: a oD
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'oD' -> 'oD' changed=False reasons=['too_short']
+
+ORIG: a
+CORR: a
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+
+ORIG: D
+CORR: D
+  token: 'D' -> 'D' changed=False reasons=['too_short']
+
+ORIG: =
+CORR: =
+
+ORIG: =
+CORR: =
+
+ORIG: I =" cy.
+CORR: I =" cy.
+  token: 'I' -> 'I' changed=False reasons=['too_short']
+  token: 'cy' -> 'cy' changed=False reasons=['too_short']
+
+ORIG: 3, >a at
+CORR: 3, >a at
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'at' -> 'at' changed=False reasons=['too_short']
+

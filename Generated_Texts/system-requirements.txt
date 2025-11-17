@@ -1,0 +1,268 @@
+Original Lines (OCR):
+| |
+> ot a C) C) |on OO 8 © Oo © |gz ox = a
+rd RA 9 =0 ry o ® ay bad z > = |e io |@Q 5%
+a a a G3 lek C) O K 3 ae ax
+ac] 3 O68 o3 x lo” z ‘oy g 6
+2 a (O pa s. ° Cc) 3 jew 2
+iS) C) C) =m g si 2 Ww
+8 + 22 6 3 g 3 5 z
+2 gy C) <
+& =. 3 oF 2
+| |
+> z or 2 eo} | a 8 9 © © 9 |on SP a o | ® z g ee) Bg & a = | | a8 gE ok 2 |26
+4 Zo 4] 9 4 38 O
+7 >» a Cc) © 2 BS 2] gS 3 25
+3 O- =| & fom K¢ = 3 a = § |890 ow C) t o
+< x 88 (© 82 3 3 |@o |o> ©.
+2 3 = a © a3 act Om a & or ° = Cc) 2 | @ (O Bi; 9
+fo} ©) on eg oO = ey
+
+Corrected Lines (after spell/fuzzy correction):
+| |
+> ot a C) C) |on OO 8 © Oo © |gz ox = a
+rd RA 9 =0 ry o ® ay bad z > = |e io |@Q 5%
+a a a G3 lek C) O K 3 ae ax
+ac] 3 O68 o3 x lo” z ‘oy g 6
+2 a (O pa s. ° Cc) 3 jew 2
+iS) C) C) =m g si 2 Ww
+8 + 22 6 3 g 3 5 z
+2 gy C) <
+& =. 3 oF 2
+| |
+> z or 2 eo} | a 8 9 © © 9 |on SP a o | ® z g ee) Bg & a = | | a8 gE ok 2 |26
+4 Zo 4] 9 4 38 O
+7 >» a Cc) © 2 BS 2] gS 3 25
+3 O- =| & fom K¢ = 3 a = § |890 ow C) t o
+< x 88 (© 82 3 3 |@o |o> ©.
+2 3 = a © a3 act Om a & or ° = Cc) 2 | @ (O Bi; 9
+fo} ©) on eg oO = ey
+
+Functional Requirements (FR) [from corrected text]:
+(none detected)
+
+Non-Functional Requirements (NFR) [from corrected text]:
+- | |
+- > ot a C) C) |on OO 8 © Oo © |gz ox = a
+- rd RA 9 =0 ry o ® ay bad z > = |e io |@Q 5%
+- a a a G3 lek C) O K 3 ae ax
+- ac] 3 O68 o3 x lo” z ‘oy g 6
+- 2 a (O pa s. ° Cc) 3 jew 2
+- iS) C) C) =m g si 2 Ww
+- 8 + 22 6 3 g 3 5 z
+- 2 gy C) <
+- & =. 3 oF 2
+- | |
+- > z or 2 eo} | a 8 9 © © 9 |on SP a o | ® z g ee) Bg & a = | | a8 gE ok 2 |26
+- 4 Zo 4] 9 4 38 O
+- 7 >» a Cc) © 2 BS 2] gS 3 25
+- 3 O- =| & fom K¢ = 3 a = § |890 ow C) t o
+- < x 88 (© 82 3 3 |@o |o> ©.
+- 2 3 = a © a3 act Om a & or ° = Cc) 2 | @ (O Bi; 9
+- fo} ©) on eg oO = ey
+
+Corrections detail (original -> corrected) and reasons:
+ORIG: | |
+CORR: | |
+
+ORIG: > ot a C) C) |on OO 8 © Oo © |gz ox = a
+CORR: > ot a C) C) |on OO 8 © Oo © |gz ox = a
+  token: 'ot' -> 'ot' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'C' -> 'C' changed=False reasons=['too_short']
+  token: 'C' -> 'C' changed=False reasons=['too_short']
+  token: 'on' -> 'on' changed=False reasons=['too_short']
+  token: 'OO' -> 'OO' changed=False reasons=['too_short']
+  token: '8' -> '8' changed=False reasons=['not_word']
+  token: 'Oo' -> 'Oo' changed=False reasons=['too_short']
+  token: 'gz' -> 'gz' changed=False reasons=['too_short']
+  token: 'ox' -> 'ox' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+
+ORIG: rd RA 9 =0 ry o ® ay bad z > = |e io |@Q 5%
+CORR: rd RA 9 =0 ry o ® ay bad z > = |e io |@Q 5%
+  token: 'rd' -> 'rd' changed=False reasons=['too_short']
+  token: 'RA' -> 'RA' changed=False reasons=['too_short']
+  token: '9' -> '9' changed=False reasons=['not_word']
+  token: '0' -> '0' changed=False reasons=['not_word']
+  token: 'ry' -> 'ry' changed=False reasons=['too_short']
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+  token: 'ay' -> 'ay' changed=False reasons=['too_short']
+  token: 'bad' -> 'bad' changed=False reasons=['in_dictionary_after_map']
+  token: 'z' -> 'z' changed=False reasons=['too_short']
+  token: 'e' -> 'e' changed=False reasons=['too_short']
+  token: 'io' -> 'io' changed=False reasons=['too_short']
+  token: 'Q' -> 'Q' changed=False reasons=['too_short']
+  token: '5' -> '5' changed=False reasons=['not_word']
+
+ORIG: a a a G3 lek C) O K 3 ae ax
+CORR: a a a G3 lek C) O K 3 ae ax
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'G3' -> 'G3' changed=False reasons=['too_short']
+  token: 'lek' -> 'lek' changed=False reasons=['in_dictionary_after_map']
+  token: 'C' -> 'C' changed=False reasons=['too_short']
+  token: 'O' -> 'O' changed=False reasons=['too_short']
+  token: 'K' -> 'K' changed=False reasons=['too_short']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: 'ae' -> 'ae' changed=False reasons=['too_short']
+  token: 'ax' -> 'ax' changed=False reasons=['too_short']
+
+ORIG: ac] 3 O68 o3 x lo” z ‘oy g 6
+CORR: ac] 3 O68 o3 x lo” z ‘oy g 6
+  token: 'ac' -> 'ac' changed=False reasons=['too_short']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: 'O68' -> 'O68' changed=False reasons=['too_short']
+  token: 'o3' -> 'o3' changed=False reasons=['too_short']
+  token: 'x' -> 'x' changed=False reasons=['too_short']
+  token: 'lo' -> 'lo' changed=False reasons=['too_short']
+  token: 'z' -> 'z' changed=False reasons=['too_short']
+  token: 'oy' -> 'oy' changed=False reasons=['too_short']
+  token: 'g' -> 'g' changed=False reasons=['too_short']
+  token: '6' -> '6' changed=False reasons=['not_word']
+
+ORIG: 2 a (O pa s. ° Cc) 3 jew 2
+CORR: 2 a (O pa s. ° Cc) 3 jew 2
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'O' -> 'O' changed=False reasons=['too_short']
+  token: 'pa' -> 'pa' changed=False reasons=['too_short']
+  token: 's' -> 's' changed=False reasons=['too_short']
+  token: 'Cc' -> 'Cc' changed=False reasons=['too_short']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: 'jew' -> 'jew' changed=False reasons=['in_dictionary_after_map']
+  token: '2' -> '2' changed=False reasons=['not_word']
+
+ORIG: iS) C) C) =m g si 2 Ww
+CORR: iS) C) C) =m g si 2 Ww
+  token: 'iS' -> 'iS' changed=False reasons=['too_short']
+  token: 'C' -> 'C' changed=False reasons=['too_short']
+  token: 'C' -> 'C' changed=False reasons=['too_short']
+  token: 'm' -> 'm' changed=False reasons=['too_short']
+  token: 'g' -> 'g' changed=False reasons=['too_short']
+  token: 'si' -> 'si' changed=False reasons=['too_short']
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: 'Ww' -> 'Ww' changed=False reasons=['too_short']
+
+ORIG: 8 + 22 6 3 g 3 5 z
+CORR: 8 + 22 6 3 g 3 5 z
+  token: '8' -> '8' changed=False reasons=['not_word']
+  token: '22' -> '22' changed=False reasons=['not_word']
+  token: '6' -> '6' changed=False reasons=['not_word']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: 'g' -> 'g' changed=False reasons=['too_short']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: '5' -> '5' changed=False reasons=['not_word']
+  token: 'z' -> 'z' changed=False reasons=['too_short']
+
+ORIG: 2 gy C) <
+CORR: 2 gy C) <
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: 'gy' -> 'gy' changed=False reasons=['too_short']
+  token: 'C' -> 'C' changed=False reasons=['too_short']
+
+ORIG: & =. 3 oF 2
+CORR: & =. 3 oF 2
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: 'oF' -> 'oF' changed=False reasons=['too_short']
+  token: '2' -> '2' changed=False reasons=['not_word']
+
+ORIG: | |
+CORR: | |
+
+ORIG: > z or 2 eo} | a 8 9 © © 9 |on SP a o | ® z g ee) Bg & a = | | a8 gE ok 2 |26
+CORR: > z or 2 eo} | a 8 9 © © 9 |on SP a o | ® z g ee) Bg & a = | | a8 gE ok 2 |26
+  token: 'z' -> 'z' changed=False reasons=['too_short']
+  token: 'or' -> 'or' changed=False reasons=['too_short']
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: 'eo' -> 'eo' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: '8' -> '8' changed=False reasons=['not_word']
+  token: '9' -> '9' changed=False reasons=['not_word']
+  token: '9' -> '9' changed=False reasons=['not_word']
+  token: 'on' -> 'on' changed=False reasons=['too_short']
+  token: 'SP' -> 'SP' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+  token: 'z' -> 'z' changed=False reasons=['too_short']
+  token: 'g' -> 'g' changed=False reasons=['too_short']
+  token: 'ee' -> 'ee' changed=False reasons=['too_short']
+  token: 'Bg' -> 'Bg' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'a8' -> 'a8' changed=False reasons=['too_short']
+  token: 'gE' -> 'gE' changed=False reasons=['too_short']
+  token: 'ok' -> 'ok' changed=False reasons=['too_short']
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: '26' -> '26' changed=False reasons=['not_word']
+
+ORIG: 4 Zo 4] 9 4 38 O
+CORR: 4 Zo 4] 9 4 38 O
+  token: '4' -> '4' changed=False reasons=['not_word']
+  token: 'Zo' -> 'Zo' changed=False reasons=['too_short']
+  token: '4' -> '4' changed=False reasons=['not_word']
+  token: '9' -> '9' changed=False reasons=['not_word']
+  token: '4' -> '4' changed=False reasons=['not_word']
+  token: '38' -> '38' changed=False reasons=['not_word']
+  token: 'O' -> 'O' changed=False reasons=['too_short']
+
+ORIG: 7 >» a Cc) © 2 BS 2] gS 3 25
+CORR: 7 >» a Cc) © 2 BS 2] gS 3 25
+  token: '7' -> '7' changed=False reasons=['not_word']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'Cc' -> 'Cc' changed=False reasons=['too_short']
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: 'BS' -> 'BS' changed=False reasons=['too_short']
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: 'gS' -> 'gS' changed=False reasons=['too_short']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: '25' -> '25' changed=False reasons=['not_word']
+
+ORIG: 3 O- =| & fom K¢ = 3 a = § |890 ow C) t o
+CORR: 3 O- =| & fom K¢ = 3 a = § |890 ow C) t o
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: 'O' -> 'O' changed=False reasons=['too_short']
+  token: 'fom' -> 'fom' changed=False reasons=['best_candidate:from', 'best_score:0.514', 'orig_score:0.603']
+  token: 'K' -> 'K' changed=False reasons=['too_short']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: '890' -> '890' changed=False reasons=['not_word']
+  token: 'ow' -> 'ow' changed=False reasons=['too_short']
+  token: 'C' -> 'C' changed=False reasons=['too_short']
+  token: 't' -> 't' changed=False reasons=['too_short']
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+
+ORIG: < x 88 (© 82 3 3 |@o |o> ©.
+CORR: < x 88 (© 82 3 3 |@o |o> ©.
+  token: 'x' -> 'x' changed=False reasons=['too_short']
+  token: '88' -> '88' changed=False reasons=['not_word']
+  token: '82' -> '82' changed=False reasons=['not_word']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+
+ORIG: 2 3 = a © a3 act Om a & or ° = Cc) 2 | @ (O Bi; 9
+CORR: 2 3 = a © a3 act Om a & or ° = Cc) 2 | @ (O Bi; 9
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'a3' -> 'a3' changed=False reasons=['too_short']
+  token: 'act' -> 'act' changed=False reasons=['in_dictionary_after_map']
+  token: 'Om' -> 'Om' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'or' -> 'or' changed=False reasons=['too_short']
+  token: 'Cc' -> 'Cc' changed=False reasons=['too_short']
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: 'O' -> 'O' changed=False reasons=['too_short']
+  token: 'Bi' -> 'Bi' changed=False reasons=['too_short']
+  token: '9' -> '9' changed=False reasons=['not_word']
+
+ORIG: fo} ©) on eg oO = ey
+CORR: fo} ©) on eg oO = ey
+  token: 'fo' -> 'fo' changed=False reasons=['too_short']
+  token: 'on' -> 'on' changed=False reasons=['too_short']
+  token: 'eg' -> 'eg' changed=False reasons=['too_short']
+  token: 'oO' -> 'oO' changed=False reasons=['too_short']
+  token: 'ey' -> 'ey' changed=False reasons=['too_short']
+

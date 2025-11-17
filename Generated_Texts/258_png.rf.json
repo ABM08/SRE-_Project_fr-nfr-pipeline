@@ -1,8 +1,397 @@
 {
-  "image_filename": "258_png.rf.80cb4cb970432e24c894a9c7d78214ad.png",
-  "original_text": "Home Security System\nInstall new\ncameras\nReceive alerts\nO ©\na Remove camera >\n| Dispatch\nHomeowner responses Emergency services\nActivate camera\n7 Alert personnel\n<<extends>3-\" 7\nContact police }*”” i\n/<sincludes>>\nDeter intruders Detect threats\nSecurity system",
-  "cleaned_text": "Home Security System Install new cameras Receive alerts O © a Remove camera > | Dispatch Homeowner responses Emergency services Activate camera 7 Alert personnel <<extends>3-\" 7 Contact police }*”” i /<sincludes>> Deter intruders Detect threats Security system",
-  "predicted_label": "FR",
-  "explanation": "This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: \"Home Security System Install new cameras Receive alerts O © a Remove camera > | Dispatch Homeowner responses Emergency services Activate camera 7 Alert personnel <<extends>3-\" 7 Contact police }*”” i /<sincludes>> Deter intruders Detect threats Security system\". Suggested representation: actor → action → system response. Example derived FRs: \n- Actor gets notification\n- System sends alert\n- System logs the event",
-  "processed_at": "2025-11-16T17:37:04.362363Z"
+  "image": "258_png.rf.80cb4cb970432e24c894a9c7d78214ad.png",
+  "lines": [
+    {
+      "original_text": "“| “ey 7 / Snes sy. tr vn << “yy",
+      "corrected_text": "“| “ey 7 / Snes sy. tr vn << “yy",
+      "conf": 37,
+      "left": 285,
+      "top": 0,
+      "width": 721,
+      "height": 117,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "ey",
+          "ey",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "7",
+          "7",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "Snes",
+          "Snes",
+          false,
+          [
+            "best_candidate:sones",
+            "best_score:0.533",
+            "orig_score:0.616"
+          ]
+        ],
+        [
+          "sy",
+          "sy",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "tr",
+          "tr",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "vn",
+          "vn",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "yy",
+          "yy",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Uy > 730. er. tig 2,",
+      "corrected_text": "Uy > 730. er. tig 2,",
+      "conf": 40,
+      "left": 579,
+      "top": 309,
+      "width": 710,
+      "height": 135,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Uy",
+          "Uy",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "730",
+          "730",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "er",
+          "er",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "tig",
+          "tig",
+          false,
+          [
+            "best_candidate:twig",
+            "best_score:0.514",
+            "orig_score:0.609"
+          ]
+        ],
+        [
+          "2",
+          "2",
+          false,
+          [
+            "not_word"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Vea = Seong ea.",
+      "corrected_text": "Vea = Seong ea.",
+      "conf": 40,
+      "left": 483,
+      "top": 458,
+      "width": 694,
+      "height": 124,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Vea",
+          "Vea",
+          false,
+          [
+            "best_candidate:vera",
+            "best_score:0.514",
+            "orig_score:0.606"
+          ]
+        ],
+        [
+          "Seong",
+          "Seong",
+          false,
+          [
+            "best_candidate:sejong",
+            "best_score:0.545",
+            "orig_score:0.622"
+          ]
+        ],
+        [
+          "ea",
+          "ea",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "2o, Mires a \\ C)",
+      "corrected_text": "2o, Mires a \\ C)",
+      "conf": 38,
+      "left": 514,
+      "top": 625,
+      "width": 1078,
+      "height": 107,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "2o",
+          "2o",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Mires",
+          "Mires",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "C",
+          "C",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Sa meen vai ar on a ~ “Sl Me C",
+      "corrected_text": "Sa meen vai ar on a ~ “Sl Me C",
+      "conf": 50,
+      "left": 426,
+      "top": 744,
+      "width": 1173,
+      "height": 147,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Sa",
+          "Sa",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "meen",
+          "meen",
+          false,
+          [
+            "best_candidate:men",
+            "best_score:0.514",
+            "orig_score:0.600"
+          ]
+        ],
+        [
+          "vai",
+          "vai",
+          false,
+          [
+            "best_candidate:vair",
+            "best_score:0.514",
+            "orig_score:0.603"
+          ]
+        ],
+        [
+          "ar",
+          "ar",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "on",
+          "on",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Sl",
+          "Sl",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Me",
+          "Me",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "C",
+          "C",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "“reg, Le Pea,",
+      "corrected_text": "“reg, Le Pea,",
+      "conf": 30,
+      "left": 758,
+      "top": 925,
+      "width": 191,
+      "height": 111,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "reg",
+          "reg",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Le",
+          "Le",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Pea",
+          "Pea",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "st “a,",
+      "corrected_text": "st “a,",
+      "conf": 22,
+      "left": 236,
+      "top": 1065,
+      "width": 185,
+      "height": 218,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "st",
+          "st",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    }
+  ],
+  "fr_list": [],
+  "nfr_list": [
+    "“| “ey 7 / Snes sy. tr vn << “yy",
+    "Uy > 730. er. tig 2,",
+    "Vea = Seong ea.",
+    "2o, Mires a \\ C)",
+    "Sa meen vai ar on a ~ “Sl Me C",
+    "“reg, Le Pea,",
+    "st “a,"
+  ],
+  "processed_at": "2025-11-17T09:12:32.685419Z"
 }

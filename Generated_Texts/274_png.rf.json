@@ -1,8 +1,320 @@
 {
-  "image_filename": "274_png.rf.91013e92baf0caf33c6fde5bb9a55620.png",
-  "original_text": "Household Library System\nI Add book\nHousehold member NS]\n> Retrieve book 7 i\nStore user Extermal D8\n=<\nAdmin\nGenerate report",
-  "cleaned_text": "Household Library System I Add book Household member NS] > Retrieve book 7 i Store user Extermal D8 =< Admin Generate report",
-  "predicted_label": "FR",
-  "explanation": "This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: \"Household Library System I Add book Household member NS] > Retrieve book 7 i Store user Extermal D8 =< Admin Generate report\". Suggested representation: actor → action → system response. Example derived FRs: \n- Actor gets notification\n- System sends alert\n- System logs the event",
-  "processed_at": "2025-11-16T17:37:06.897471Z"
+  "image": "274_png.rf.91013e92baf0caf33c6fde5bb9a55620.png",
+  "lines": [
+    {
+      "original_text": "Household Library System",
+      "corrected_text": "Household Library System",
+      "conf": 92,
+      "left": 448,
+      "top": 45,
+      "width": 351,
+      "height": 41,
+      "label_original": "FR",
+      "score_original": 0.8,
+      "label_corrected": "FR",
+      "score_corrected": 0.8,
+      "token_corrections": [
+        [
+          "Household",
+          "Household",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Library",
+          "Library",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "System",
+          "System",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "t a Nene 1 | Add book",
+      "corrected_text": "t a Nene 1 | Add book",
+      "conf": 48,
+      "left": 118,
+      "top": 151,
+      "width": 594,
+      "height": 155,
+      "label_original": "FR",
+      "score_original": 1.0,
+      "label_corrected": "FR",
+      "score_corrected": 1.0,
+      "token_corrections": [
+        [
+          "t",
+          "t",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Nene",
+          "Nene",
+          false,
+          [
+            "best_candidate:sene",
+            "best_score:0.450",
+            "orig_score:0.612"
+          ]
+        ],
+        [
+          "1",
+          "1",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "Add",
+          "Add",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "book",
+          "book",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Household id",
+      "corrected_text": "Household id",
+      "conf": 90,
+      "left": 26,
+      "top": 320,
+      "width": 144,
+      "height": 43,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Household",
+          "Household",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "id",
+          "id",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Retrieve book. at |",
+      "corrected_text": "Retrieve book. at |",
+      "conf": 63,
+      "left": 707,
+      "top": 403,
+      "width": 825,
+      "height": 154,
+      "label_original": "FR",
+      "score_original": 1.9,
+      "label_corrected": "FR",
+      "score_corrected": 1.9,
+      "token_corrections": [
+        [
+          "Retrieve",
+          "Retrieve",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "book",
+          "book",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "at",
+          "at",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Admin os \\ rin a Store user External E DB [)",
+      "corrected_text": "Admin os \\ rin a Store user External E DB [)",
+      "conf": 66,
+      "left": 141,
+      "top": 576,
+      "width": 1432,
+      "height": 144,
+      "label_original": "FR",
+      "score_original": 1.8,
+      "label_corrected": "FR",
+      "score_corrected": 1.8,
+      "token_corrections": [
+        [
+          "Admin",
+          "Admin",
+          false,
+          [
+            "best_candidate:amin",
+            "best_score:0.533",
+            "orig_score:0.628"
+          ]
+        ],
+        [
+          "os",
+          "os",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "rin",
+          "rin",
+          false,
+          [
+            "best_candidate:ruin",
+            "best_score:0.514",
+            "orig_score:0.600"
+          ]
+        ],
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Store",
+          "Store",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "user",
+          "user",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "External",
+          "External",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "E",
+          "E",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "DB",
+          "DB",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Generate report report",
+      "corrected_text": "Generate report report",
+      "conf": 96,
+      "left": 971,
+      "top": 763,
+      "width": 212,
+      "height": 43,
+      "label_original": "FR",
+      "score_original": 1.9,
+      "label_corrected": "FR",
+      "score_corrected": 1.9,
+      "token_corrections": [
+        [
+          "Generate",
+          "Generate",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "report",
+          "report",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "report",
+          "report",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    }
+  ],
+  "fr_list": [
+    "Household Library System",
+    "t a Nene 1 | Add book",
+    "Retrieve book. at |",
+    "Admin os \\ rin a Store user External E DB [)",
+    "Generate report report"
+  ],
+  "nfr_list": [
+    "Household id"
+  ],
+  "processed_at": "2025-11-17T09:12:39.724361Z"
 }

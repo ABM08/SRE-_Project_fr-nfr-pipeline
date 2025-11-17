@@ -1,0 +1,114 @@
+Original Lines (OCR):
+qe Understand the Use F a Aa St andar d | Write ree Clear and
+Stakeholders orma Concise
+Requirements
+\ f
+Implement Control Version ==> E Effective ffective Create Create an qn SRS SRS —>» ees 4 Requirements. ee Requirements p rioritiz rat
+Z a Document \ \
+Include Clarity C Visuals V a al for Collaborate Validate Validate and are
+ell Ee
+
+Corrected Lines (after spell/fuzzy correction):
+qe Understand the Use F a Aa St andar d | Write ree Clear and
+Stakeholders orma Concise
+Requirements
+\ f
+Implement Control Version ==> E Effective ffective Create Create an qn SRS SRS —>» ees 4 Requirements. ee Requirements p rioritiz rat
+Z a Document \ \
+Include Clarity C Visuals V a al for Collaborate Validate Validate and are
+ell Ee
+
+Functional Requirements (FR) [from corrected text]:
+- Implement Control Version ==> E Effective ffective Create Create an qn SRS SRS —>» ees 4 Requirements. ee Requirements p rioritiz rat
+
+Non-Functional Requirements (NFR) [from corrected text]:
+- qe Understand the Use F a Aa St andar d | Write ree Clear and
+- Stakeholders orma Concise
+- Requirements
+- \ f
+- Z a Document \ \
+- Include Clarity C Visuals V a al for Collaborate Validate Validate and are
+- ell Ee
+
+Corrections detail (original -> corrected) and reasons:
+ORIG: qe Understand the Use F a Aa St andar d | Write ree Clear and
+CORR: qe Understand the Use F a Aa St andar d | Write ree Clear and
+  token: 'qe' -> 'qe' changed=False reasons=['too_short']
+  token: 'Understand' -> 'Understand' changed=False reasons=['in_dictionary_after_map']
+  token: 'the' -> 'the' changed=False reasons=['in_dictionary_after_map']
+  token: 'Use' -> 'Use' changed=False reasons=['in_dictionary_after_map']
+  token: 'F' -> 'F' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'Aa' -> 'Aa' changed=False reasons=['too_short']
+  token: 'St' -> 'St' changed=False reasons=['too_short']
+  token: 'andar' -> 'andar' changed=False reasons=['best_candidate:adar', 'best_score:0.533', 'orig_score:0.600']
+  token: 'd' -> 'd' changed=False reasons=['too_short']
+  token: 'Write' -> 'Write' changed=False reasons=['in_dictionary_after_map']
+  token: 'ree' -> 'ree' changed=False reasons=['best_candidate:tree', 'best_score:0.514', 'orig_score:0.603']
+  token: 'Clear' -> 'Clear' changed=False reasons=['in_dictionary_after_map']
+  token: 'and' -> 'and' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: Stakeholders orma Concise
+CORR: Stakeholders orma Concise
+  token: 'Stakeholders' -> 'Stakeholders' changed=False reasons=['in_dictionary_after_map']
+  token: 'orma' -> 'orma' changed=False reasons=['best_candidate:norma', 'best_score:0.533', 'orig_score:0.600']
+  token: 'Concise' -> 'Concise' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: Requirements
+CORR: Requirements
+  token: 'Requirements' -> 'Requirements' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: \ f
+CORR: \ f
+  token: 'f' -> 'f' changed=False reasons=['too_short']
+
+ORIG: Implement Control Version ==> E Effective ffective Create Create an qn SRS SRS —>» ees 4 Requirements. ee Requirements p rioritiz rat
+CORR: Implement Control Version ==> E Effective ffective Create Create an qn SRS SRS —>» ees 4 Requirements. ee Requirements p rioritiz rat
+  token: 'Implement' -> 'Implement' changed=False reasons=['in_dictionary_after_map']
+  token: 'Control' -> 'Control' changed=False reasons=['in_dictionary_after_map']
+  token: 'Version' -> 'Version' changed=False reasons=['in_dictionary_after_map']
+  token: 'E' -> 'E' changed=False reasons=['too_short']
+  token: 'Effective' -> 'Effective' changed=False reasons=['in_dictionary_after_map']
+  token: 'ffective' -> 'ffective' changed=False reasons=['best_candidate:effective', 'best_score:0.568', 'orig_score:0.600']
+  token: 'Create' -> 'Create' changed=False reasons=['in_dictionary_after_map']
+  token: 'Create' -> 'Create' changed=False reasons=['in_dictionary_after_map']
+  token: 'an' -> 'an' changed=False reasons=['too_short']
+  token: 'qn' -> 'qn' changed=False reasons=['too_short']
+  token: 'SRS' -> 'SRS' changed=False reasons=['best_candidate:ss', 'best_score:0.524', 'orig_score:0.603']
+  token: 'SRS' -> 'SRS' changed=False reasons=['best_candidate:ss', 'best_score:0.524', 'orig_score:0.603']
+  token: 'ees' -> 'ees' changed=False reasons=['best_candidate:es', 'best_score:0.514', 'orig_score:0.600']
+  token: '4' -> '4' changed=False reasons=['not_word']
+  token: 'Requirements' -> 'Requirements' changed=False reasons=['in_dictionary_after_map']
+  token: 'ee' -> 'ee' changed=False reasons=['too_short']
+  token: 'Requirements' -> 'Requirements' changed=False reasons=['in_dictionary_after_map']
+  token: 'p' -> 'p' changed=False reasons=['too_short']
+  token: 'rioritiz' -> 'rioritiz' changed=False reasons=['best_candidate:prioritize', 'best_score:0.533', 'orig_score:0.600']
+  token: 'rat' -> 'rat' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: Z a Document \ \
+CORR: Z a Document \ \
+  token: 'Z' -> 'Z' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'Document' -> 'Document' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: Include Clarity C Visuals V a al for Collaborate Validate Validate and are
+CORR: Include Clarity C Visuals V a al for Collaborate Validate Validate and are
+  token: 'Include' -> 'Include' changed=False reasons=['in_dictionary_after_map']
+  token: 'Clarity' -> 'Clarity' changed=False reasons=['in_dictionary_after_map']
+  token: 'C' -> 'C' changed=False reasons=['too_short']
+  token: 'Visuals' -> 'Visuals' changed=False reasons=['in_dictionary_after_map']
+  token: 'V' -> 'V' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'al' -> 'al' changed=False reasons=['too_short']
+  token: 'for' -> 'for' changed=False reasons=['in_dictionary_after_map']
+  token: 'Collaborate' -> 'Collaborate' changed=False reasons=['in_dictionary_after_map']
+  token: 'Validate' -> 'Validate' changed=False reasons=['in_dictionary_after_map']
+  token: 'Validate' -> 'Validate' changed=False reasons=['in_dictionary_after_map']
+  token: 'and' -> 'and' changed=False reasons=['in_dictionary_after_map']
+  token: 'are' -> 'are' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: ell Ee
+CORR: ell Ee
+  token: 'ell' -> 'ell' changed=False reasons=['in_dictionary_after_map']
+  token: 'Ee' -> 'Ee' changed=False reasons=['too_short']
+

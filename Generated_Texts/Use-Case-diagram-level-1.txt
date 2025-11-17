@@ -1,0 +1,96 @@
+Original Lines (OCR):
+Library i b r a ry System S V S t @ mM
+ho) SS —
+{2}Register User
+Attendant pay tt qd Borrower 0
+@ {3 }Return a Book {4}Renew Loan
+{S}Purchase a Book
+Librarian D Ey
+Supplier LJ
+
+Corrected Lines (after spell/fuzzy correction):
+Library i b r a ry System S V S t @ mM
+ho) SS —
+{2}Register User
+Attendant pay tt qd Borrower 0
+@ {3 }Return a Book {4}Renew Loan
+{S}Purchase a Book
+Librarian D Ey
+Supplier LJ
+
+Functional Requirements (FR) [from corrected text]:
+- Library i b r a ry System S V S t @ mM
+- {2}Register User
+
+Non-Functional Requirements (NFR) [from corrected text]:
+- ho) SS —
+- Attendant pay tt qd Borrower 0
+- @ {3 }Return a Book {4}Renew Loan
+- {S}Purchase a Book
+- Librarian D Ey
+- Supplier LJ
+
+Corrections detail (original -> corrected) and reasons:
+ORIG: Library i b r a ry System S V S t @ mM
+CORR: Library i b r a ry System S V S t @ mM
+  token: 'Library' -> 'Library' changed=False reasons=['in_dictionary_after_map']
+  token: 'i' -> 'i' changed=False reasons=['too_short']
+  token: 'b' -> 'b' changed=False reasons=['too_short']
+  token: 'r' -> 'r' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'ry' -> 'ry' changed=False reasons=['too_short']
+  token: 'System' -> 'System' changed=False reasons=['in_dictionary_after_map']
+  token: 'S' -> 'S' changed=False reasons=['too_short']
+  token: 'V' -> 'V' changed=False reasons=['too_short']
+  token: 'S' -> 'S' changed=False reasons=['too_short']
+  token: 't' -> 't' changed=False reasons=['too_short']
+  token: 'mM' -> 'mM' changed=False reasons=['too_short']
+
+ORIG: ho) SS —
+CORR: ho) SS —
+  token: 'ho' -> 'ho' changed=False reasons=['too_short']
+  token: 'SS' -> 'SS' changed=False reasons=['too_short']
+
+ORIG: {2}Register User
+CORR: {2}Register User
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: 'Register' -> 'Register' changed=False reasons=['in_dictionary_after_map']
+  token: 'User' -> 'User' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: Attendant pay tt qd Borrower 0
+CORR: Attendant pay tt qd Borrower 0
+  token: 'Attendant' -> 'Attendant' changed=False reasons=['in_dictionary_after_map']
+  token: 'pay' -> 'pay' changed=False reasons=['in_dictionary_after_map']
+  token: 'tt' -> 'tt' changed=False reasons=['too_short']
+  token: 'qd' -> 'qd' changed=False reasons=['too_short']
+  token: 'Borrower' -> 'Borrower' changed=False reasons=['in_dictionary_after_map']
+  token: '0' -> '0' changed=False reasons=['not_word']
+
+ORIG: @ {3 }Return a Book {4}Renew Loan
+CORR: @ {3 }Return a Book {4}Renew Loan
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: 'Return' -> 'Return' changed=False reasons=['in_dictionary_after_map']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'Book' -> 'Book' changed=False reasons=['in_dictionary_after_map']
+  token: '4' -> '4' changed=False reasons=['not_word']
+  token: 'Renew' -> 'Renew' changed=False reasons=['in_dictionary_after_map']
+  token: 'Loan' -> 'Loan' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: {S}Purchase a Book
+CORR: {S}Purchase a Book
+  token: 'S' -> 'S' changed=False reasons=['too_short']
+  token: 'Purchase' -> 'Purchase' changed=False reasons=['in_dictionary_after_map']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'Book' -> 'Book' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: Librarian D Ey
+CORR: Librarian D Ey
+  token: 'Librarian' -> 'Librarian' changed=False reasons=['in_dictionary_after_map']
+  token: 'D' -> 'D' changed=False reasons=['too_short']
+  token: 'Ey' -> 'Ey' changed=False reasons=['too_short']
+
+ORIG: Supplier LJ
+CORR: Supplier LJ
+  token: 'Supplier' -> 'Supplier' changed=False reasons=['in_dictionary_after_map']
+  token: 'LJ' -> 'LJ' changed=False reasons=['too_short']
+

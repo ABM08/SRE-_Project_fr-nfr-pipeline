@@ -1,16 +1,50 @@
-Original Text:
-Hotel Reservation System Generate reports Manage booking a O <cextend>> Hotel Admin : Customer ; (~)
+Original Lines (OCR):
+Hotel Reservation System
+Generate reports
+Ss al Manage booking Upgrade room Hotel Admin
+Customer US om S
 
-Functional Requirements (FR):
-- Actor gets notification
-- System sends alert
-- System logs the event
+Corrected Lines (after spell/fuzzy correction):
+Hotel Reservation System
+Generate reports
+Ss al Manage booking Upgrade room Hotel Admin
+Customer US om S
 
-Non-Functional Requirements (NFR):
-- Notification delivered within 2 seconds
-- System handles 100 events per minute
+Functional Requirements (FR) [from corrected text]:
+- Hotel Reservation System
+- Generate reports
+- Ss al Manage booking Upgrade room Hotel Admin
 
-Generated Explanation:
-This requirement is classified as a Non-Functional Requirement (NFR). It specifies a quality or performance constraint rather than a specific behavior. Suggested targets to record: latency, throughput, reliability, and availability. Example derived NFRs: 
-- Notification delivered within 2 seconds
-- System handles 100 events per minute
+Non-Functional Requirements (NFR) [from corrected text]:
+- Customer US om S
+
+Corrections detail (original -> corrected) and reasons:
+ORIG: Hotel Reservation System
+CORR: Hotel Reservation System
+  token: 'Hotel' -> 'Hotel' changed=False reasons=['in_dictionary_after_map']
+  token: 'Reservation' -> 'Reservation' changed=False reasons=['in_dictionary_after_map']
+  token: 'System' -> 'System' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: Generate reports
+CORR: Generate reports
+  token: 'Generate' -> 'Generate' changed=False reasons=['in_dictionary_after_map']
+  token: 'reports' -> 'reports' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: Ss al Manage booking Upgrade room Hotel Admin
+CORR: Ss al Manage booking Upgrade room Hotel Admin
+  token: 'Ss' -> 'Ss' changed=False reasons=['too_short']
+  token: 'al' -> 'al' changed=False reasons=['too_short']
+  token: 'Manage' -> 'Manage' changed=False reasons=['in_dictionary_after_map']
+  token: 'booking' -> 'booking' changed=False reasons=['in_dictionary_after_map']
+  token: 'Upgrade' -> 'Upgrade' changed=False reasons=['in_dictionary_after_map']
+  token: 'room' -> 'room' changed=False reasons=['in_dictionary_after_map']
+  token: 'Hotel' -> 'Hotel' changed=False reasons=['in_dictionary_after_map']
+  token: 'Admin' -> 'Admin' changed=False reasons=['best_candidate:amin', 'best_score:0.533', 'orig_score:0.628']
+
+ORIG: Customer US om S
+CORR: Customer US om S
+  token: 'Customer' -> 'Customer' changed=False reasons=['in_dictionary_after_map']
+  token: 'US' -> 'US' changed=False reasons=['too_short']
+  token: 'om' -> 'om' changed=False reasons=['too_short']
+  token: 'S' -> 'S' changed=False reasons=['too_short']
+

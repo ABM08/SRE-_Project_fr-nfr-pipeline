@@ -1,8 +1,480 @@
 {
-  "image_filename": "226_png.rf.ff5ab7c5fa69265a9c34b9e4ba29b713.png",
-  "original_text": "Exam Marking System\nSubmit Paper eextends>\nf ecinchde>>\ni <dinchiderm veer\" Review marks\nVerify details\nSet grade\nTeacher k boundaries Student\n\\\n*esinchudes>\nf Mark paper Distribute papers \\\nMarker | >\nFlag cheating Release grades\nExam Board",
-  "cleaned_text": "Exam Marking System Submit Paper eextends> f ecinchde>> i <dinchiderm veer\" Review marks Verify details Set grade Teacher k boundaries Student \\ *esinchudes> f Mark paper Distribute papers \\ Marker | > Flag cheating Release grades Exam Board",
-  "predicted_label": "FR",
-  "explanation": "This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: \"Exam Marking System Submit Paper eextends> f ecinchde>> i <dinchiderm veer\" Review marks Verify details Set grade Teacher k boundaries Student \\ *esinchudes> f Mark paper Distribute papers \\ Marker | > Flag cheating Release grades Exam Board\". Suggested representation: actor → action → system response. Example derived FRs: \n- Actor gets notification\n- System sends alert\n- System logs the event",
-  "processed_at": "2025-11-16T17:36:59.158830Z"
+  "image": "226_png.rf.ff5ab7c5fa69265a9c34b9e4ba29b713.png",
+  "lines": [
+    {
+      "original_text": "Exam Marking Submit System Paper Come) xten Cmte)",
+      "corrected_text": "Exam Marking Submit System Paper Come) xten Cmte)",
+      "conf": 79,
+      "left": 306,
+      "top": 38,
+      "width": 1006,
+      "height": 144,
+      "label_original": "FR",
+      "score_original": 1.8,
+      "label_corrected": "FR",
+      "score_corrected": 1.8,
+      "token_corrections": [
+        [
+          "Exam",
+          "Exam",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Marking",
+          "Marking",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Submit",
+          "Submit",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "System",
+          "System",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Paper",
+          "Paper",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Come",
+          "Come",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "xten",
+          "xten",
+          false,
+          [
+            "best_candidate:ten",
+            "best_score:0.514",
+            "orig_score:0.619"
+          ]
+        ],
+        [
+          "Cmte",
+          "Cmte",
+          false,
+          [
+            "best_candidate:comte",
+            "best_score:0.533",
+            "orig_score:0.616"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": ": : <s<include>>",
+      "corrected_text": ": : <s<include>>",
+      "conf": 49,
+      "left": 507,
+      "top": 276,
+      "width": 134,
+      "height": 31,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "s",
+          "s",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "include",
+          "include",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Review marks",
+      "corrected_text": "Review marks",
+      "conf": 96,
+      "left": 1003,
+      "top": 317,
+      "width": 148,
+      "height": 19,
+      "label_original": "FR",
+      "score_original": 1.0,
+      "label_corrected": "FR",
+      "score_corrected": 1.0,
+      "token_corrections": [
+        [
+          "Review",
+          "Review",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "marks",
+          "marks",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "a Verify details boundaries Set grade",
+      "corrected_text": "a Verify details boundaries Set grade",
+      "conf": 84,
+      "left": 105,
+      "top": 375,
+      "width": 1089,
+      "height": 122,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Verify",
+          "Verify",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "details",
+          "details",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "boundaries",
+          "boundaries",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Set",
+          "Set",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "grade",
+          "grade",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Teacher cn Student Sit de",
+      "corrected_text": "Teacher cn Student Sit de",
+      "conf": 85,
+      "left": 94,
+      "top": 512,
+      "width": 1461,
+      "height": 20,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Teacher",
+          "Teacher",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "cn",
+          "cn",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Student",
+          "Student",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Sit",
+          "Sit",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "de",
+          "de",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "\\eaincludes>",
+      "corrected_text": "\\eaincludes>",
+      "conf": 32,
+      "left": 536,
+      "top": 576,
+      "width": 125,
+      "height": 27,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "eaincludes",
+          "eaincludes",
+          false,
+          [
+            "best_candidate:includes",
+            "best_score:0.533",
+            "orig_score:0.625"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Marker Va a i x. Mark paper ‘ Distribute papers \\ \\",
+      "corrected_text": "Marker Va a i x. Mark paper ‘ Distribute papers \\ \\",
+      "conf": 69,
+      "left": 21,
+      "top": 622,
+      "width": 1433,
+      "height": 204,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Marker",
+          "Marker",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Va",
+          "Va",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "i",
+          "i",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "x",
+          "x",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Mark",
+          "Mark",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "paper",
+          "paper",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Distribute",
+          "Distribute",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "papers",
+          "papers",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Flag cheating Release grades",
+      "corrected_text": "Flag cheating Release grades",
+      "conf": 95,
+      "left": 392,
+      "top": 891,
+      "width": 687,
+      "height": 23,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Flag",
+          "Flag",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "cheating",
+          "cheating",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Release",
+          "Release",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "grades",
+          "grades",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Exam => Board Boa",
+      "corrected_text": "Exam => Board Boa",
+      "conf": 73,
+      "left": 1449,
+      "top": 949,
+      "width": 130,
+      "height": 19,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Exam",
+          "Exam",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Board",
+          "Board",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Boa",
+          "Boa",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    }
+  ],
+  "fr_list": [
+    "Exam Marking Submit System Paper Come) xten Cmte)",
+    "Review marks"
+  ],
+  "nfr_list": [
+    ": : <s<include>>",
+    "a Verify details boundaries Set grade",
+    "Teacher cn Student Sit de",
+    "\\eaincludes>",
+    "Marker Va a i x. Mark paper ‘ Distribute papers \\ \\",
+    "Flag cheating Release grades",
+    "Exam => Board Boa"
+  ],
+  "processed_at": "2025-11-17T09:12:18.832580Z"
 }

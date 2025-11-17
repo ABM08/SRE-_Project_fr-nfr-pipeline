@@ -1,0 +1,414 @@
+{
+  "image": "UML_use_case_example-800x707.png",
+  "lines": [
+    {
+      "original_text": "Online Shopping System",
+      "corrected_text": "Online Shopping System",
+      "conf": 96,
+      "left": 592,
+      "top": 125,
+      "width": 340,
+      "height": 49,
+      "label_original": "FR",
+      "score_original": 0.8,
+      "label_corrected": "FR",
+      "score_corrected": 0.8,
+      "token_corrections": [
+        [
+          "Online",
+          "Online",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Shopping",
+          "Shopping",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "System",
+          "System",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "A uthentication uthenticatic <Service>> <Service>:",
+      "corrected_text": "A uthentication uthenticatic <Service>> <Service>:",
+      "conf": 71,
+      "left": 1280,
+      "top": 336,
+      "width": 191,
+      "height": 48,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "A",
+          "A",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "uthentication",
+          "uthentication",
+          false,
+          [
+            "best_candidate:authentication",
+            "best_score:0.578",
+            "orig_score:0.603"
+          ]
+        ],
+        [
+          "uthenticatic",
+          "uthenticatic",
+          false,
+          [
+            "no_candidates"
+          ]
+        ],
+        [
+          "Service",
+          "Service",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Service",
+          "Service",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "<<include>s",
+      "corrected_text": "<<include>s",
+      "conf": 27,
+      "left": 554,
+      "top": 414,
+      "width": 169,
+      "height": 34,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "include",
+          "include",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "s",
+          "s",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "~ Make",
+      "corrected_text": "~ Make",
+      "conf": 74,
+      "left": 274,
+      "top": 494,
+      "width": 495,
+      "height": 29,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Make",
+          "Make",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Purchase Purchase",
+      "corrected_text": "Purchase Purchase",
+      "conf": 96,
+      "left": 663,
+      "top": 533,
+      "width": 128,
+      "height": 40,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Purchase",
+          "Purchase",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Purchase",
+          "Purchase",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Customer l I <<include>> Identity Provider",
+      "corrected_text": "Customer l I <<include>> Identity Provider",
+      "conf": 75,
+      "left": 132,
+      "top": 647,
+      "width": 1323,
+      "height": 46,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Customer",
+          "Customer",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "l",
+          "l",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "I",
+          "I",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "include",
+          "include",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Identity",
+          "Identity",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Provider",
+          "Provider",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "mM 4",
+      "corrected_text": "mM 4",
+      "conf": 65,
+      "left": 213,
+      "top": 710,
+      "width": 841,
+      "height": 23,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "mM",
+          "mM",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "4",
+          "4",
+          false,
+          [
+            "not_word"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "; Checkout Complete LZ NJ | | Credit Payment Service Servic",
+      "corrected_text": "; Checkout Complete LZ NJ | | Credit Payment Service Servic",
+      "conf": 73,
+      "left": 397,
+      "top": 748,
+      "width": 1075,
+      "height": 302,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Checkout",
+          "Checkout",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Complete",
+          "Complete",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "LZ",
+          "LZ",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "NJ",
+          "NJ",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Credit",
+          "Credit",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Payment",
+          "Payment",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Service",
+          "Service",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Servic",
+          "Servic",
+          false,
+          [
+            "best_candidate:service",
+            "best_score:0.560",
+            "orig_score:0.600"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "PayPal P Pp",
+      "corrected_text": "PayPal P Pp",
+      "conf": 52,
+      "left": 1224,
+      "top": 1382,
+      "width": 98,
+      "height": 32,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "PayPal",
+          "PayPal",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "P",
+          "P",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Pp",
+          "Pp",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    }
+  ],
+  "fr_list": [
+    "Online Shopping System"
+  ],
+  "nfr_list": [
+    "A uthentication uthenticatic <Service>> <Service>:",
+    "<<include>s",
+    "~ Make",
+    "Purchase Purchase",
+    "Customer l I <<include>> Identity Provider",
+    "mM 4",
+    "; Checkout Complete LZ NJ | | Credit Payment Service Servic",
+    "PayPal P Pp"
+  ],
+  "processed_at": "2025-11-17T09:12:54.456046Z"
+}

@@ -1,8 +1,318 @@
 {
-  "image_filename": "259_png.rf.d184ce9fa6a74e4797345dc92dfd3450.png",
-  "original_text": "Home Security System\nInstall new\ncameras\nReceive alerts\nO ©\na Remove camera >\n| Dispatch\nHomeowner responses Emergency services\nActivate\ncamera od Alert personnel\n<<extends>3-\" 3\nContact police }*”” i\n/<sincludes>>\nDeter intruders Detect threats\nSecurity system",
-  "cleaned_text": "Home Security System Install new cameras Receive alerts O © a Remove camera > | Dispatch Homeowner responses Emergency services Activate camera od Alert personnel <<extends>3-\" 3 Contact police }*”” i /<sincludes>> Deter intruders Detect threats Security system",
-  "predicted_label": "FR",
-  "explanation": "This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: \"Home Security System Install new cameras Receive alerts O © a Remove camera > | Dispatch Homeowner responses Emergency services Activate camera od Alert personnel <<extends>3-\" 3 Contact police }*”” i /<sincludes>> Deter intruders Detect threats Security system\". Suggested representation: actor → action → system response. Example derived FRs: \n- Actor gets notification\n- System sends alert\n- System logs the event",
-  "processed_at": "2025-11-16T17:37:04.658017Z"
+  "image": "259_png.rf.d184ce9fa6a74e4797345dc92dfd3450.png",
+  "lines": [
+    {
+      "original_text": "Op, 0, (J “hing in, 7 Sine th << “yy",
+      "corrected_text": "Op, 0, (J “hing in, 7 Sine th << “yy",
+      "conf": 38,
+      "left": 285,
+      "top": 0,
+      "width": 721,
+      "height": 117,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Op",
+          "Op",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "0",
+          "0",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "J",
+          "J",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "hing",
+          "hing",
+          false,
+          [
+            "best_candidate:thing",
+            "best_score:0.533",
+            "orig_score:0.600"
+          ]
+        ],
+        [
+          "in",
+          "in",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "7",
+          "7",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "Sine",
+          "Sine",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "th",
+          "th",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "yy",
+          "yy",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "~~",
+      "corrected_text": "~~",
+      "conf": 18,
+      "left": 664,
+      "top": 165,
+      "width": 186,
+      "height": 130,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": []
+    },
+    {
+      "original_text": "Sta —s",
+      "corrected_text": "Sta —s",
+      "conf": 17,
+      "left": 575,
+      "top": 310,
+      "width": 714,
+      "height": 129,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Sta",
+          "Sta",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "s",
+          "s",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "me. Sethe. Seong ea.",
+      "corrected_text": "me. Sethe. Seong ea.",
+      "conf": 34,
+      "left": 496,
+      "top": 465,
+      "width": 681,
+      "height": 83,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "me",
+          "me",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Sethe",
+          "Sethe",
+          false,
+          [
+            "best_candidate:seethe",
+            "best_score:0.545",
+            "orig_score:0.603"
+          ]
+        ],
+        [
+          "Seong",
+          "Seong",
+          false,
+          [
+            "best_candidate:sejong",
+            "best_score:0.545",
+            "orig_score:0.622"
+          ]
+        ],
+        [
+          "ea",
+          "ea",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "a \\",
+      "corrected_text": "a \\",
+      "conf": 24,
+      "left": 609,
+      "top": 625,
+      "width": 152,
+      "height": 107,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Sa Pe i j a a “Sl",
+      "corrected_text": "Sa Pe i j a a “Sl",
+      "conf": 31,
+      "left": 426,
+      "top": 744,
+      "width": 1163,
+      "height": 147,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Sa",
+          "Sa",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Pe",
+          "Pe",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "i",
+          "i",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "j",
+          "j",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Sl",
+          "Sl",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "“a,",
+      "corrected_text": "“a,",
+      "conf": 11,
+      "left": 236,
+      "top": 1159,
+      "width": 172,
+      "height": 124,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    }
+  ],
+  "fr_list": [],
+  "nfr_list": [
+    "Op, 0, (J “hing in, 7 Sine th << “yy",
+    "~~",
+    "Sta —s",
+    "me. Sethe. Seong ea.",
+    "a \\",
+    "Sa Pe i j a a “Sl",
+    "“a,"
+  ],
+  "processed_at": "2025-11-17T09:12:33.417503Z"
 }

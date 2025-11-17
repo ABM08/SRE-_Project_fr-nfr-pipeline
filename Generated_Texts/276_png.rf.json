@@ -1,8 +1,368 @@
 {
-  "image_filename": "276_png.rf.bbdfc1b5020b87597e89e2b2e6bc488e.png",
-  "original_text": "Household Library System\nI Add book\nHousehold Senter\n> Retrieve book 7 |\n. External DB\na Store user\nCreate information\na room\nAdmin\nGenerate report\nDelete room",
-  "cleaned_text": "Household Library System I Add book Household Senter > Retrieve book 7 | . External DB a Store user Create information a room Admin Generate report Delete room",
-  "predicted_label": "FR",
-  "explanation": "This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: \"Household Library System I Add book Household Senter > Retrieve book 7 |\". Suggested representation: actor → action → system response. Example derived FRs: \n- Actor gets notification\n- System sends alert\n- System logs the event",
-  "processed_at": "2025-11-16T17:37:07.365349Z"
+  "image": "276_png.rf.bbdfc1b5020b87597e89e2b2e6bc488e.png",
+  "lines": [
+    {
+      "original_text": "Household",
+      "corrected_text": "Household",
+      "conf": 96,
+      "left": 448,
+      "top": 50,
+      "width": 141,
+      "height": 24,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Household",
+          "Household",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "t a Nene 1 | Add book",
+      "corrected_text": "t a Nene 1 | Add book",
+      "conf": 48,
+      "left": 118,
+      "top": 151,
+      "width": 594,
+      "height": 155,
+      "label_original": "FR",
+      "score_original": 1.0,
+      "label_corrected": "FR",
+      "score_corrected": 1.0,
+      "token_corrections": [
+        [
+          "t",
+          "t",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Nene",
+          "Nene",
+          false,
+          [
+            "best_candidate:sene",
+            "best_score:0.450",
+            "orig_score:0.612"
+          ]
+        ],
+        [
+          "1",
+          "1",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "Add",
+          "Add",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "book",
+          "book",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Household id ss Retrieve book. 7 at i",
+      "corrected_text": "Household id ss Retrieve book. 7 at i",
+      "conf": 65,
+      "left": 26,
+      "top": 320,
+      "width": 1506,
+      "height": 227,
+      "label_original": "FR",
+      "score_original": 1.0,
+      "label_corrected": "FR",
+      "score_corrected": 1.0,
+      "token_corrections": [
+        [
+          "Household",
+          "Household",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "id",
+          "id",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "ss",
+          "ss",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Retrieve",
+          "Retrieve",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "book",
+          "book",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "7",
+          "7",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "at",
+          "at",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "i",
+          "i",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "= | Create information Store user External E DB [)",
+      "corrected_text": "= | Create information Store user External E DB [)",
+      "conf": 79,
+      "left": 194,
+      "top": 576,
+      "width": 1379,
+      "height": 55,
+      "label_original": "FR",
+      "score_original": 1.8,
+      "label_corrected": "FR",
+      "score_corrected": 1.8,
+      "token_corrections": [
+        [
+          "Create",
+          "Create",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "information",
+          "information",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Store",
+          "Store",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "user",
+          "user",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "External",
+          "External",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "E",
+          "E",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "DB",
+          "DB",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Xi room \\",
+      "corrected_text": "Xi room \\",
+      "conf": 66,
+      "left": 194,
+      "top": 656,
+      "width": 769,
+      "height": 56,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Xi",
+          "Xi",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "room",
+          "room",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Admin vin",
+      "corrected_text": "Admin vin",
+      "conf": 62,
+      "left": 140,
+      "top": 727,
+      "width": 84,
+      "height": 25,
+      "label_original": "FR",
+      "score_original": 0.8,
+      "label_corrected": "FR",
+      "score_corrected": 0.8,
+      "token_corrections": [
+        [
+          "Admin",
+          "Admin",
+          false,
+          [
+            "best_candidate:amin",
+            "best_score:0.533",
+            "orig_score:0.628"
+          ]
+        ],
+        [
+          "vin",
+          "vin",
+          false,
+          [
+            "best_candidate:vino",
+            "best_score:0.514",
+            "orig_score:0.600"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Delete room Generate report",
+      "corrected_text": "Delete room Generate report",
+      "conf": 89,
+      "left": 542,
+      "top": 763,
+      "width": 641,
+      "height": 38,
+      "label_original": "FR",
+      "score_original": 1.9,
+      "label_corrected": "FR",
+      "score_corrected": 1.9,
+      "token_corrections": [
+        [
+          "Delete",
+          "Delete",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "room",
+          "room",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Generate",
+          "Generate",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "report",
+          "report",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    }
+  ],
+  "fr_list": [
+    "t a Nene 1 | Add book",
+    "Household id ss Retrieve book. 7 at i",
+    "= | Create information Store user External E DB [)",
+    "Admin vin",
+    "Delete room Generate report"
+  ],
+  "nfr_list": [
+    "Household",
+    "Xi room \\"
+  ],
+  "processed_at": "2025-11-17T09:12:42.372832Z"
 }

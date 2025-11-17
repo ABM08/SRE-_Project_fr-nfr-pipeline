@@ -1,17 +1,169 @@
-Original Text:
-O iY Admin Flight Reservation System f Generate ° reporis Schedule flights Browse: flights View details ) a Passenger
+Original Lines (OCR):
+a
++ ) =
+iQ Foo] =, ey
+== o 2
+ao
+o |
+— 2
+@ S roy 3
+=
+Qa. oO
+pe 2.
+© o ©
+2 33 ©
+i) o a
+wo Dee
+mr wo
+fou =
+=
+=
+Bd I a cy.
+3. at
 
-Functional Requirements (FR):
-- Actor gets notification
-- System sends alert
-- System logs the event
+Corrected Lines (after spell/fuzzy correction):
+a
++ ) =
+iQ Foo] =, ey
+== o 2
+ao
+o |
+— 2
+@ S roy 3
+=
+Qa. oO
+pe 2.
+© o ©
+2 33 ©
+i) o a
+wo Dee
+mr wo
+fou =
+=
+=
+Bd I a cy.
+3. at
 
-Non-Functional Requirements (NFR):
-- Notification delivered within 2 seconds
-- System handles 100 events per minute
+Functional Requirements (FR) [from corrected text]:
+(none detected)
 
-Generated Explanation:
-This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: "O iY Admin Flight Reservation System f Generate ° reporis Schedule flights Browse: flights View details ) a Passenger". Suggested representation: actor → action → system response. Example derived FRs: 
-- Actor gets notification
-- System sends alert
-- System logs the event
+Non-Functional Requirements (NFR) [from corrected text]:
+- a
+- + ) =
+- iQ Foo] =, ey
+- == o 2
+- ao
+- o |
+- — 2
+- @ S roy 3
+- =
+- Qa. oO
+- pe 2.
+- © o ©
+- 2 33 ©
+- i) o a
+- wo Dee
+- mr wo
+- fou =
+- =
+- =
+- Bd I a cy.
+- 3. at
+
+Corrections detail (original -> corrected) and reasons:
+ORIG: a
+CORR: a
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+
+ORIG: + ) =
+CORR: + ) =
+
+ORIG: iQ Foo] =, ey
+CORR: iQ Foo] =, ey
+  token: 'iQ' -> 'iQ' changed=False reasons=['too_short']
+  token: 'Foo' -> 'Foo' changed=False reasons=['best_candidate:oo', 'best_score:0.608', 'orig_score:0.603']
+  token: 'ey' -> 'ey' changed=False reasons=['too_short']
+
+ORIG: == o 2
+CORR: == o 2
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+  token: '2' -> '2' changed=False reasons=['not_word']
+
+ORIG: ao
+CORR: ao
+  token: 'ao' -> 'ao' changed=False reasons=['too_short']
+
+ORIG: o |
+CORR: o |
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+
+ORIG: — 2
+CORR: — 2
+  token: '2' -> '2' changed=False reasons=['not_word']
+
+ORIG: @ S roy 3
+CORR: @ S roy 3
+  token: 'S' -> 'S' changed=False reasons=['too_short']
+  token: 'roy' -> 'roy' changed=False reasons=['in_dictionary_after_map']
+  token: '3' -> '3' changed=False reasons=['not_word']
+
+ORIG: =
+CORR: =
+
+ORIG: Qa. oO
+CORR: Qa. oO
+  token: 'Qa' -> 'Qa' changed=False reasons=['too_short']
+  token: 'oO' -> 'oO' changed=False reasons=['too_short']
+
+ORIG: pe 2.
+CORR: pe 2.
+  token: 'pe' -> 'pe' changed=False reasons=['too_short']
+  token: '2' -> '2' changed=False reasons=['not_word']
+
+ORIG: © o ©
+CORR: © o ©
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+
+ORIG: 2 33 ©
+CORR: 2 33 ©
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: '33' -> '33' changed=False reasons=['not_word']
+
+ORIG: i) o a
+CORR: i) o a
+  token: 'i' -> 'i' changed=False reasons=['too_short']
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+
+ORIG: wo Dee
+CORR: wo Dee
+  token: 'wo' -> 'wo' changed=False reasons=['too_short']
+  token: 'Dee' -> 'Dee' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: mr wo
+CORR: mr wo
+  token: 'mr' -> 'mr' changed=False reasons=['too_short']
+  token: 'wo' -> 'wo' changed=False reasons=['too_short']
+
+ORIG: fou =
+CORR: fou =
+  token: 'fou' -> 'fou' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: =
+CORR: =
+
+ORIG: =
+CORR: =
+
+ORIG: Bd I a cy.
+CORR: Bd I a cy.
+  token: 'Bd' -> 'Bd' changed=False reasons=['too_short']
+  token: 'I' -> 'I' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'cy' -> 'cy' changed=False reasons=['too_short']
+
+ORIG: 3. at
+CORR: 3. at
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: 'at' -> 'at' changed=False reasons=['too_short']
+

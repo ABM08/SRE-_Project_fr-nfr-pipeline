@@ -1,0 +1,450 @@
+{
+  "image": "Use-Case-diagram-level-1.png",
+  "lines": [
+    {
+      "original_text": "Library i b r a ry System S V S t @ mM",
+      "corrected_text": "Library i b r a ry System S V S t @ mM",
+      "conf": 66,
+      "left": 623,
+      "top": 32,
+      "width": 421,
+      "height": 66,
+      "label_original": "FR",
+      "score_original": 0.8,
+      "label_corrected": "FR",
+      "score_corrected": 0.8,
+      "token_corrections": [
+        [
+          "Library",
+          "Library",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "i",
+          "i",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "b",
+          "b",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "r",
+          "r",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "ry",
+          "ry",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "System",
+          "System",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "S",
+          "S",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "V",
+          "V",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "S",
+          "S",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "t",
+          "t",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "mM",
+          "mM",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "ho) SS —",
+      "corrected_text": "ho) SS —",
+      "conf": 52,
+      "left": 80,
+      "top": 130,
+      "width": 1359,
+      "height": 170,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "ho",
+          "ho",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "SS",
+          "SS",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "{2}Register User",
+      "corrected_text": "{2}Register User",
+      "conf": 92,
+      "left": 741,
+      "top": 344,
+      "width": 295,
+      "height": 39,
+      "label_original": "FR",
+      "score_original": 2.7,
+      "label_corrected": "FR",
+      "score_corrected": 2.7,
+      "token_corrections": [
+        [
+          "2",
+          "2",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "Register",
+          "Register",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "User",
+          "User",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Attendant pay tt qd Borrower 0",
+      "corrected_text": "Attendant pay tt qd Borrower 0",
+      "conf": 74,
+      "left": 1,
+      "top": 462,
+      "width": 1583,
+      "height": 56,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Attendant",
+          "Attendant",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "pay",
+          "pay",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "tt",
+          "tt",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "qd",
+          "qd",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Borrower",
+          "Borrower",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "0",
+          "0",
+          false,
+          [
+            "not_word"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "@ {3 }Return a Book {4}Renew Loan",
+      "corrected_text": "@ {3 }Return a Book {4}Renew Loan",
+      "conf": 87,
+      "left": 82,
+      "top": 557,
+      "width": 1202,
+      "height": 48,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "3",
+          "3",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "Return",
+          "Return",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Book",
+          "Book",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "4",
+          "4",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "Renew",
+          "Renew",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Loan",
+          "Loan",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "{S}Purchase a Book",
+      "corrected_text": "{S}Purchase a Book",
+      "conf": 92,
+      "left": 866,
+      "top": 792,
+      "width": 347,
+      "height": 38,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "S",
+          "S",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Purchase",
+          "Purchase",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Book",
+          "Book",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Librarian D Ey",
+      "corrected_text": "Librarian D Ey",
+      "conf": 44,
+      "left": 1436,
+      "top": 873,
+      "width": 164,
+      "height": 33,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Librarian",
+          "Librarian",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "D",
+          "D",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Ey",
+          "Ey",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Supplier LJ",
+      "corrected_text": "Supplier LJ",
+      "conf": 68,
+      "left": 22,
+      "top": 916,
+      "width": 148,
+      "height": 38,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Supplier",
+          "Supplier",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "LJ",
+          "LJ",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    }
+  ],
+  "fr_list": [
+    "Library i b r a ry System S V S t @ mM",
+    "{2}Register User"
+  ],
+  "nfr_list": [
+    "ho) SS —",
+    "Attendant pay tt qd Borrower 0",
+    "@ {3 }Return a Book {4}Renew Loan",
+    "{S}Purchase a Book",
+    "Librarian D Ey",
+    "Supplier LJ"
+  ],
+  "processed_at": "2025-11-17T09:12:57.268115Z"
+}

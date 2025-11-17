@@ -1,17 +1,101 @@
-Original Text:
-Home Security System Install new cameras Receive alerts O © a Remove camera > | Dispatch Homeowner responses Emergency services Alert personnel <<extends>>,.-""" Contact police }*”” i /<sincludes>> Deter intruders Detect threats Security system
+Original Lines (OCR):
+& “ey Ons ny in, WX 7 Ls / Snes tr << “yy
+om on me,
+con fo ey. cn tig
+“eta en, Pr, Seong “85 ea
+0, 0) Seq
+ha. a \ \
+Sa at ar oo “Sl
+La eta,
+“a,
 
-Functional Requirements (FR):
-- Actor gets notification
-- System sends alert
-- System logs the event
+Corrected Lines (after spell/fuzzy correction):
+& “ey Ons ny in, WX 7 Ls / Snes tr << “yy
+om on me,
+con fo ey. cn tig
+“eta en, Pr, Seong “85 ea
+0, 0) Seq
+ha. a \ \
+Sa at ar oo “Sl
+La eta,
+“a,
 
-Non-Functional Requirements (NFR):
-- Notification delivered within 2 seconds
-- System handles 100 events per minute
+Functional Requirements (FR) [from corrected text]:
+(none detected)
 
-Generated Explanation:
-This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: "Home Security System Install new cameras Receive alerts O © a Remove camera > | Dispatch Homeowner responses Emergency services Alert personnel <<extends>>,". Suggested representation: actor → action → system response. Example derived FRs: 
-- Actor gets notification
-- System sends alert
-- System logs the event
+Non-Functional Requirements (NFR) [from corrected text]:
+- & “ey Ons ny in, WX 7 Ls / Snes tr << “yy
+- om on me,
+- con fo ey. cn tig
+- “eta en, Pr, Seong “85 ea
+- 0, 0) Seq
+- ha. a \ \
+- Sa at ar oo “Sl
+- La eta,
+- “a,
+
+Corrections detail (original -> corrected) and reasons:
+ORIG: & “ey Ons ny in, WX 7 Ls / Snes tr << “yy
+CORR: & “ey Ons ny in, WX 7 Ls / Snes tr << “yy
+  token: 'ey' -> 'ey' changed=False reasons=['too_short']
+  token: 'Ons' -> 'Ons' changed=False reasons=['best_candidate:tons', 'best_score:0.514', 'orig_score:0.606']
+  token: 'ny' -> 'ny' changed=False reasons=['too_short']
+  token: 'in' -> 'in' changed=False reasons=['too_short']
+  token: 'WX' -> 'WX' changed=False reasons=['too_short']
+  token: '7' -> '7' changed=False reasons=['not_word']
+  token: 'Ls' -> 'Ls' changed=False reasons=['too_short']
+  token: 'Snes' -> 'Snes' changed=False reasons=['best_candidate:sones', 'best_score:0.533', 'orig_score:0.616']
+  token: 'tr' -> 'tr' changed=False reasons=['too_short']
+  token: 'yy' -> 'yy' changed=False reasons=['too_short']
+
+ORIG: om on me,
+CORR: om on me,
+  token: 'om' -> 'om' changed=False reasons=['too_short']
+  token: 'on' -> 'on' changed=False reasons=['too_short']
+  token: 'me' -> 'me' changed=False reasons=['too_short']
+
+ORIG: con fo ey. cn tig
+CORR: con fo ey. cn tig
+  token: 'con' -> 'con' changed=False reasons=['in_dictionary_after_map']
+  token: 'fo' -> 'fo' changed=False reasons=['too_short']
+  token: 'ey' -> 'ey' changed=False reasons=['too_short']
+  token: 'cn' -> 'cn' changed=False reasons=['too_short']
+  token: 'tig' -> 'tig' changed=False reasons=['best_candidate:twig', 'best_score:0.514', 'orig_score:0.609']
+
+ORIG: “eta en, Pr, Seong “85 ea
+CORR: “eta en, Pr, Seong “85 ea
+  token: 'eta' -> 'eta' changed=False reasons=['in_dictionary_after_map']
+  token: 'en' -> 'en' changed=False reasons=['too_short']
+  token: 'Pr' -> 'Pr' changed=False reasons=['too_short']
+  token: 'Seong' -> 'Seong' changed=False reasons=['best_candidate:sejong', 'best_score:0.545', 'orig_score:0.622']
+  token: '85' -> '85' changed=False reasons=['not_word']
+  token: 'ea' -> 'ea' changed=False reasons=['too_short']
+
+ORIG: 0, 0) Seq
+CORR: 0, 0) Seq
+  token: '0' -> '0' changed=False reasons=['not_word']
+  token: '0' -> '0' changed=False reasons=['not_word']
+  token: 'Seq' -> 'Seq' changed=False reasons=['best_candidate:se', 'best_score:0.486', 'orig_score:0.600']
+
+ORIG: ha. a \ \
+CORR: ha. a \ \
+  token: 'ha' -> 'ha' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+
+ORIG: Sa at ar oo “Sl
+CORR: Sa at ar oo “Sl
+  token: 'Sa' -> 'Sa' changed=False reasons=['too_short']
+  token: 'at' -> 'at' changed=False reasons=['too_short']
+  token: 'ar' -> 'ar' changed=False reasons=['too_short']
+  token: 'oo' -> 'oo' changed=False reasons=['too_short']
+  token: 'Sl' -> 'Sl' changed=False reasons=['too_short']
+
+ORIG: La eta,
+CORR: La eta,
+  token: 'La' -> 'La' changed=False reasons=['too_short']
+  token: 'eta' -> 'eta' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: “a,
+CORR: “a,
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+

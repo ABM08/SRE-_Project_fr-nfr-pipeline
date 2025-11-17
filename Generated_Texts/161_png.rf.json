@@ -1,8 +1,204 @@
 {
-  "image_filename": "161_png.rf.9b59349532828392441cbb4243d36000.png",
-  "original_text": "Hotel Reservation System\nGenerate reports\nL. Manage booking .\nO << \"Reextendo> Hotel Admin\n“**+-{Upgrade room\nCustomer Comm)",
-  "cleaned_text": "Hotel Reservation System Generate reports L. Manage booking . O << \"Reextendo> Hotel Admin “**+-{Upgrade room Customer Comm)",
-  "predicted_label": "NFR",
-  "explanation": "This requirement is classified as a Non-Functional Requirement (NFR). It specifies a quality or performance constraint rather than a specific behavior. Suggested targets to record: latency, throughput, reliability, and availability. Example derived NFRs: \n- Notification delivered within 2 seconds\n- System handles 100 events per minute",
-  "processed_at": "2025-11-16T17:36:56.645988Z"
+  "image": "161_png.rf.9b59349532828392441cbb4243d36000.png",
+  "lines": [
+    {
+      "original_text": "Hotel Reservation System",
+      "corrected_text": "Hotel Reservation System",
+      "conf": 96,
+      "left": 236,
+      "top": 58,
+      "width": 275,
+      "height": 23,
+      "label_original": "FR",
+      "score_original": 0.8,
+      "label_corrected": "FR",
+      "score_corrected": 0.8,
+      "token_corrections": [
+        [
+          "Hotel",
+          "Hotel",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Reservation",
+          "Reservation",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "System",
+          "System",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Generate reports",
+      "corrected_text": "Generate reports",
+      "conf": 96,
+      "left": 1035,
+      "top": 240,
+      "width": 179,
+      "height": 23,
+      "label_original": "FR",
+      "score_original": 1.9,
+      "label_corrected": "FR",
+      "score_corrected": 1.9,
+      "token_corrections": [
+        [
+          "Generate",
+          "Generate",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "reports",
+          "reports",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "© ra Manage booking Hotel Admin",
+      "corrected_text": "© ra Manage booking Hotel Admin",
+      "conf": 87,
+      "left": 60,
+      "top": 356,
+      "width": 1519,
+      "height": 105,
+      "label_original": "FR",
+      "score_original": 0.8,
+      "label_corrected": "FR",
+      "score_corrected": 0.8,
+      "token_corrections": [
+        [
+          "ra",
+          "ra",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Manage",
+          "Manage",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "booking",
+          "booking",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Hotel",
+          "Hotel",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Admin",
+          "Admin",
+          false,
+          [
+            "best_candidate:amin",
+            "best_score:0.533",
+            "orig_score:0.628"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "; room!",
+      "corrected_text": "; room!",
+      "conf": 58,
+      "left": 226,
+      "top": 514,
+      "width": 53,
+      "height": 16,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "room",
+          "room",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Customer US om",
+      "corrected_text": "Customer US om",
+      "conf": 78,
+      "left": 22,
+      "top": 556,
+      "width": 103,
+      "height": 20,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Customer",
+          "Customer",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "US",
+          "US",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "om",
+          "om",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    }
+  ],
+  "fr_list": [
+    "Hotel Reservation System",
+    "Generate reports",
+    "© ra Manage booking Hotel Admin"
+  ],
+  "nfr_list": [
+    "; room!",
+    "Customer US om"
+  ],
+  "processed_at": "2025-11-17T09:11:57.552149Z"
 }

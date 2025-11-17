@@ -1,8 +1,252 @@
 {
-  "image_filename": "162_png.rf.9f9caf94ff0090b9c66b7e7a5b894845.png",
-  "original_text": "Hotel Reservation System\nGenerate\nBook rooms reports\nManage booking a\nO <cextend>> Hotel Admin\nN\nCustomer Comm)",
-  "cleaned_text": "Hotel Reservation System Generate Book rooms reports Manage booking a O <cextend>> Hotel Admin N Customer Comm)",
-  "predicted_label": "NFR",
-  "explanation": "This requirement is classified as a Non-Functional Requirement (NFR). It specifies a quality or performance constraint rather than a specific behavior. Suggested targets to record: latency, throughput, reliability, and availability. Example derived NFRs: \n- Notification delivered within 2 seconds\n- System handles 100 events per minute",
-  "processed_at": "2025-11-16T17:36:56.861972Z"
+  "image": "162_png.rf.9f9caf94ff0090b9c66b7e7a5b894845.png",
+  "lines": [
+    {
+      "original_text": "Hotel Reservation System",
+      "corrected_text": "Hotel Reservation System",
+      "conf": 96,
+      "left": 236,
+      "top": 58,
+      "width": 275,
+      "height": 23,
+      "label_original": "FR",
+      "score_original": 0.8,
+      "label_corrected": "FR",
+      "score_corrected": 0.8,
+      "token_corrections": [
+        [
+          "Hotel",
+          "Hotel",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Reservation",
+          "Reservation",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "System",
+          "System",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Book rooms Generate",
+      "corrected_text": "Book rooms Generate",
+      "conf": 95,
+      "left": 380,
+      "top": 216,
+      "width": 126,
+      "height": 20,
+      "label_original": "FR",
+      "score_original": 1.9,
+      "label_corrected": "FR",
+      "score_corrected": 1.9,
+      "token_corrections": [
+        [
+          "Book",
+          "Book",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "rooms",
+          "rooms",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Generate",
+          "Generate",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "reports",
+      "corrected_text": "reports",
+      "conf": 94,
+      "left": 1147,
+      "top": 247,
+      "width": 74,
+      "height": 23,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "reports",
+          "reports",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "O “| Manage booking ewe Upgrade Hotel Admin",
+      "corrected_text": "O “| Manage booking ewe Upgrade Hotel Admin",
+      "conf": 77,
+      "left": 60,
+      "top": 395,
+      "width": 1519,
+      "height": 99,
+      "label_original": "FR",
+      "score_original": 0.8,
+      "label_corrected": "FR",
+      "score_corrected": 0.8,
+      "token_corrections": [
+        [
+          "O",
+          "O",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Manage",
+          "Manage",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "booking",
+          "booking",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "ewe",
+          "ewe",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Upgrade",
+          "Upgrade",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Hotel",
+          "Hotel",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Admin",
+          "Admin",
+          false,
+          [
+            "best_candidate:amin",
+            "best_score:0.533",
+            "orig_score:0.628"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "room",
+      "corrected_text": "room",
+      "conf": 96,
+      "left": 986,
+      "top": 504,
+      "width": 54,
+      "height": 16,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "room",
+          "room",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Customer US om",
+      "corrected_text": "Customer US om",
+      "conf": 78,
+      "left": 22,
+      "top": 556,
+      "width": 103,
+      "height": 20,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Customer",
+          "Customer",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "US",
+          "US",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "om",
+          "om",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    }
+  ],
+  "fr_list": [
+    "Hotel Reservation System",
+    "Book rooms Generate",
+    "O “| Manage booking ewe Upgrade Hotel Admin"
+  ],
+  "nfr_list": [
+    "reports",
+    "room",
+    "Customer US om"
+  ],
+  "processed_at": "2025-11-17T09:11:58.131743Z"
 }

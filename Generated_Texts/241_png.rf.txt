@@ -1,16 +1,147 @@
-Original Text:
-Course Registration System Student | <cincludes>> Verify student details “ Add courses Drop course Admin > Fone Programme Remove courses Set programme Distribute timetables
+Original Lines (OCR):
+fe) fo}
+wo oO
+wo o 3 2,
+c=} oa 3 9 = ee =
+2
+3 3 2 2 8 a 2
+® a oO © 8. tay 3
+3
+2
+§
+= 2 3 z < o =
+s = 2 3 a 8 & =
+= = 3 8 g = 2
+a & 2 a 8 x
+Ey
 
-Functional Requirements (FR):
-- Actor gets notification
-- System sends alert
-- System logs the event
+Corrected Lines (after spell/fuzzy correction):
+fe) fo}
+wo oO
+wo o 3 2,
+c=} oa 3 9 = ee =
+2
+3 3 2 2 8 a 2
+® a oO © 8. tay 3
+3
+2
+§
+= 2 3 z < o =
+s = 2 3 a 8 & =
+= = 3 8 g = 2
+a & 2 a 8 x
+Ey
 
-Non-Functional Requirements (NFR):
-- Notification delivered within 2 seconds
-- System handles 100 events per minute
+Functional Requirements (FR) [from corrected text]:
+(none detected)
 
-Generated Explanation:
-This requirement is classified as a Non-Functional Requirement (NFR). It specifies a quality or performance constraint rather than a specific behavior. Suggested targets to record: latency, throughput, reliability, and availability. Example derived NFRs: 
-- Notification delivered within 2 seconds
-- System handles 100 events per minute
+Non-Functional Requirements (NFR) [from corrected text]:
+- fe) fo}
+- wo oO
+- wo o 3 2,
+- c=} oa 3 9 = ee =
+- 2
+- 3 3 2 2 8 a 2
+- ® a oO © 8. tay 3
+- 3
+- 2
+- §
+- = 2 3 z < o =
+- s = 2 3 a 8 & =
+- = = 3 8 g = 2
+- a & 2 a 8 x
+- Ey
+
+Corrections detail (original -> corrected) and reasons:
+ORIG: fe) fo}
+CORR: fe) fo}
+  token: 'fe' -> 'fe' changed=False reasons=['too_short']
+  token: 'fo' -> 'fo' changed=False reasons=['too_short']
+
+ORIG: wo oO
+CORR: wo oO
+  token: 'wo' -> 'wo' changed=False reasons=['too_short']
+  token: 'oO' -> 'oO' changed=False reasons=['too_short']
+
+ORIG: wo o 3 2,
+CORR: wo o 3 2,
+  token: 'wo' -> 'wo' changed=False reasons=['too_short']
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: '2' -> '2' changed=False reasons=['not_word']
+
+ORIG: c=} oa 3 9 = ee =
+CORR: c=} oa 3 9 = ee =
+  token: 'c' -> 'c' changed=False reasons=['too_short']
+  token: 'oa' -> 'oa' changed=False reasons=['too_short']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: '9' -> '9' changed=False reasons=['not_word']
+  token: 'ee' -> 'ee' changed=False reasons=['too_short']
+
+ORIG: 2
+CORR: 2
+  token: '2' -> '2' changed=False reasons=['not_word']
+
+ORIG: 3 3 2 2 8 a 2
+CORR: 3 3 2 2 8 a 2
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: '8' -> '8' changed=False reasons=['not_word']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: '2' -> '2' changed=False reasons=['not_word']
+
+ORIG: ® a oO © 8. tay 3
+CORR: ® a oO © 8. tay 3
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'oO' -> 'oO' changed=False reasons=['too_short']
+  token: '8' -> '8' changed=False reasons=['not_word']
+  token: 'tay' -> 'tay' changed=False reasons=['best_candidate:tray', 'best_score:0.514', 'orig_score:0.603']
+  token: '3' -> '3' changed=False reasons=['not_word']
+
+ORIG: 3
+CORR: 3
+  token: '3' -> '3' changed=False reasons=['not_word']
+
+ORIG: 2
+CORR: 2
+  token: '2' -> '2' changed=False reasons=['not_word']
+
+ORIG: §
+CORR: §
+
+ORIG: = 2 3 z < o =
+CORR: = 2 3 z < o =
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: 'z' -> 'z' changed=False reasons=['too_short']
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+
+ORIG: s = 2 3 a 8 & =
+CORR: s = 2 3 a 8 & =
+  token: 's' -> 's' changed=False reasons=['too_short']
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: '8' -> '8' changed=False reasons=['not_word']
+
+ORIG: = = 3 8 g = 2
+CORR: = = 3 8 g = 2
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: '8' -> '8' changed=False reasons=['not_word']
+  token: 'g' -> 'g' changed=False reasons=['too_short']
+  token: '2' -> '2' changed=False reasons=['not_word']
+
+ORIG: a & 2 a 8 x
+CORR: a & 2 a 8 x
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: '8' -> '8' changed=False reasons=['not_word']
+  token: 'x' -> 'x' changed=False reasons=['too_short']
+
+ORIG: Ey
+CORR: Ey
+  token: 'Ey' -> 'Ey' changed=False reasons=['too_short']
+

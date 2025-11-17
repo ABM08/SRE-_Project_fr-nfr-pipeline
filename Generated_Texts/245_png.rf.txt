@@ -1,19 +1,176 @@
-Original Text:
-O iY Admin Flight Reservation System f Generate ° reporis Schedule flights Browse flights View details . Reserve seat oy yr
+Original Lines (OCR):
+a
+2 =
+3 = 8]
+© s
+q =
+yn oO |
+< = ood
+© 3
+ao on = 2
+o 2 Kg
+g wad ©
+©
+oo
+gs a 2
+©
+w o
+> rd
+a =
+o =
+> —
+I a cy.
+3, 2 5 7
 
-Passenger
+Corrected Lines (after spell/fuzzy correction):
+a
+2 =
+3 = 8]
+© s
+q =
+yn oO |
+< = ood
+© 3
+ao on = 2
+o 2 Kg
+g wad ©
+©
+oo
+gs a 2
+©
+w o
+> rd
+a =
+o =
+> —
+I a cy.
+3, 2 5 7
 
-Functional Requirements (FR):
-- Actor gets notification
-- System sends alert
-- System logs the event
+Functional Requirements (FR) [from corrected text]:
+(none detected)
 
-Non-Functional Requirements (NFR):
-- Notification delivered within 2 seconds
-- System handles 100 events per minute
+Non-Functional Requirements (NFR) [from corrected text]:
+- a
+- 2 =
+- 3 = 8]
+- © s
+- q =
+- yn oO |
+- < = ood
+- © 3
+- ao on = 2
+- o 2 Kg
+- g wad ©
+- ©
+- oo
+- gs a 2
+- ©
+- w o
+- > rd
+- a =
+- o =
+- > —
+- I a cy.
+- 3, 2 5 7
 
-Generated Explanation:
-This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: "O iY Admin Flight Reservation System f Generate ° reporis Schedule flights Browse flights View details". Suggested representation: actor → action → system response. Example derived FRs: 
-- Actor gets notification
-- System sends alert
-- System logs the event
+Corrections detail (original -> corrected) and reasons:
+ORIG: a
+CORR: a
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+
+ORIG: 2 =
+CORR: 2 =
+  token: '2' -> '2' changed=False reasons=['not_word']
+
+ORIG: 3 = 8]
+CORR: 3 = 8]
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: '8' -> '8' changed=False reasons=['not_word']
+
+ORIG: © s
+CORR: © s
+  token: 's' -> 's' changed=False reasons=['too_short']
+
+ORIG: q =
+CORR: q =
+  token: 'q' -> 'q' changed=False reasons=['too_short']
+
+ORIG: yn oO |
+CORR: yn oO |
+  token: 'yn' -> 'yn' changed=False reasons=['too_short']
+  token: 'oO' -> 'oO' changed=False reasons=['too_short']
+
+ORIG: < = ood
+CORR: < = ood
+  token: 'ood' -> 'ood' changed=False reasons=['best_candidate:oo', 'best_score:0.608', 'orig_score:0.603']
+
+ORIG: © 3
+CORR: © 3
+  token: '3' -> '3' changed=False reasons=['not_word']
+
+ORIG: ao on = 2
+CORR: ao on = 2
+  token: 'ao' -> 'ao' changed=False reasons=['too_short']
+  token: 'on' -> 'on' changed=False reasons=['too_short']
+  token: '2' -> '2' changed=False reasons=['not_word']
+
+ORIG: o 2 Kg
+CORR: o 2 Kg
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: 'Kg' -> 'Kg' changed=False reasons=['too_short']
+
+ORIG: g wad ©
+CORR: g wad ©
+  token: 'g' -> 'g' changed=False reasons=['too_short']
+  token: 'wad' -> 'wad' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: ©
+CORR: ©
+
+ORIG: oo
+CORR: oo
+  token: 'oo' -> 'oo' changed=False reasons=['too_short']
+
+ORIG: gs a 2
+CORR: gs a 2
+  token: 'gs' -> 'gs' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: '2' -> '2' changed=False reasons=['not_word']
+
+ORIG: ©
+CORR: ©
+
+ORIG: w o
+CORR: w o
+  token: 'w' -> 'w' changed=False reasons=['too_short']
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+
+ORIG: > rd
+CORR: > rd
+  token: 'rd' -> 'rd' changed=False reasons=['too_short']
+
+ORIG: a =
+CORR: a =
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+
+ORIG: o =
+CORR: o =
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+
+ORIG: > —
+CORR: > —
+
+ORIG: I a cy.
+CORR: I a cy.
+  token: 'I' -> 'I' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'cy' -> 'cy' changed=False reasons=['too_short']
+
+ORIG: 3, 2 5 7
+CORR: 3, 2 5 7
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: '5' -> '5' changed=False reasons=['not_word']
+  token: '7' -> '7' changed=False reasons=['not_word']
+

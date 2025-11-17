@@ -1,17 +1,76 @@
-Original Text:
-Home Security System Install new cameras Receive alerts O © a Remove camera > | Dispatch Homeowner responses Emergency services Activate camera od Alert personnel <<extends>3-" 3 Contact police }*”” i /<sincludes>> Deter intruders Detect threats Security system
+Original Lines (OCR):
+Op, 0, (J “hing in, 7 Sine th << “yy
+~~
+Sta —s
+me. Sethe. Seong ea.
+a \
+Sa Pe i j a a “Sl
+“a,
 
-Functional Requirements (FR):
-- Actor gets notification
-- System sends alert
-- System logs the event
+Corrected Lines (after spell/fuzzy correction):
+Op, 0, (J “hing in, 7 Sine th << “yy
+~~
+Sta —s
+me. Sethe. Seong ea.
+a \
+Sa Pe i j a a “Sl
+“a,
 
-Non-Functional Requirements (NFR):
-- Notification delivered within 2 seconds
-- System handles 100 events per minute
+Functional Requirements (FR) [from corrected text]:
+(none detected)
 
-Generated Explanation:
-This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: "Home Security System Install new cameras Receive alerts O © a Remove camera > | Dispatch Homeowner responses Emergency services Activate camera od Alert personnel <<extends>3-" 3 Contact police }*”” i /<sincludes>> Deter intruders Detect threats Security system". Suggested representation: actor → action → system response. Example derived FRs: 
-- Actor gets notification
-- System sends alert
-- System logs the event
+Non-Functional Requirements (NFR) [from corrected text]:
+- Op, 0, (J “hing in, 7 Sine th << “yy
+- ~~
+- Sta —s
+- me. Sethe. Seong ea.
+- a \
+- Sa Pe i j a a “Sl
+- “a,
+
+Corrections detail (original -> corrected) and reasons:
+ORIG: Op, 0, (J “hing in, 7 Sine th << “yy
+CORR: Op, 0, (J “hing in, 7 Sine th << “yy
+  token: 'Op' -> 'Op' changed=False reasons=['too_short']
+  token: '0' -> '0' changed=False reasons=['not_word']
+  token: 'J' -> 'J' changed=False reasons=['too_short']
+  token: 'hing' -> 'hing' changed=False reasons=['best_candidate:thing', 'best_score:0.533', 'orig_score:0.600']
+  token: 'in' -> 'in' changed=False reasons=['too_short']
+  token: '7' -> '7' changed=False reasons=['not_word']
+  token: 'Sine' -> 'Sine' changed=False reasons=['in_dictionary_after_map']
+  token: 'th' -> 'th' changed=False reasons=['too_short']
+  token: 'yy' -> 'yy' changed=False reasons=['too_short']
+
+ORIG: ~~
+CORR: ~~
+
+ORIG: Sta —s
+CORR: Sta —s
+  token: 'Sta' -> 'Sta' changed=False reasons=['in_dictionary_after_map']
+  token: 's' -> 's' changed=False reasons=['too_short']
+
+ORIG: me. Sethe. Seong ea.
+CORR: me. Sethe. Seong ea.
+  token: 'me' -> 'me' changed=False reasons=['too_short']
+  token: 'Sethe' -> 'Sethe' changed=False reasons=['best_candidate:seethe', 'best_score:0.545', 'orig_score:0.603']
+  token: 'Seong' -> 'Seong' changed=False reasons=['best_candidate:sejong', 'best_score:0.545', 'orig_score:0.622']
+  token: 'ea' -> 'ea' changed=False reasons=['too_short']
+
+ORIG: a \
+CORR: a \
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+
+ORIG: Sa Pe i j a a “Sl
+CORR: Sa Pe i j a a “Sl
+  token: 'Sa' -> 'Sa' changed=False reasons=['too_short']
+  token: 'Pe' -> 'Pe' changed=False reasons=['too_short']
+  token: 'i' -> 'i' changed=False reasons=['too_short']
+  token: 'j' -> 'j' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'Sl' -> 'Sl' changed=False reasons=['too_short']
+
+ORIG: “a,
+CORR: “a,
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+

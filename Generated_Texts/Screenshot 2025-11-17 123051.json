@@ -1,0 +1,610 @@
+{
+  "image": "Screenshot 2025-11-17 123051.png",
+  "lines": [
+    {
+      "original_text": "qe Understand the Use F a Aa St andar d | Write ree Clear and",
+      "corrected_text": "qe Understand the Use F a Aa St andar d | Write ree Clear and",
+      "conf": 79,
+      "left": 179,
+      "top": 63,
+      "width": 1310,
+      "height": 51,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "qe",
+          "qe",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Understand",
+          "Understand",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "the",
+          "the",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Use",
+          "Use",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "F",
+          "F",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Aa",
+          "Aa",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "St",
+          "St",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "andar",
+          "andar",
+          false,
+          [
+            "best_candidate:adar",
+            "best_score:0.533",
+            "orig_score:0.600"
+          ]
+        ],
+        [
+          "d",
+          "d",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Write",
+          "Write",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "ree",
+          "ree",
+          false,
+          [
+            "best_candidate:tree",
+            "best_score:0.514",
+            "orig_score:0.603"
+          ]
+        ],
+        [
+          "Clear",
+          "Clear",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "and",
+          "and",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Stakeholders orma Concise",
+      "corrected_text": "Stakeholders orma Concise",
+      "conf": 93,
+      "left": 210,
+      "top": 128,
+      "width": 1198,
+      "height": 32,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Stakeholders",
+          "Stakeholders",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "orma",
+          "orma",
+          false,
+          [
+            "best_candidate:norma",
+            "best_score:0.533",
+            "orig_score:0.600"
+          ]
+        ],
+        [
+          "Concise",
+          "Concise",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Requirements",
+      "corrected_text": "Requirements",
+      "conf": 95,
+      "left": 1238,
+      "top": 174,
+      "width": 219,
+      "height": 39,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Requirements",
+          "Requirements",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "\\ f",
+      "corrected_text": "\\ f",
+      "conf": 53,
+      "left": 532,
+      "top": 250,
+      "width": 518,
+      "height": 77,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "f",
+          "f",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Implement Control Version ==> E Effective ffective Create Create an qn SRS SRS —>» ees 4 Requirements. ee Requirements p rioritiz rat",
+      "corrected_text": "Implement Control Version ==> E Effective ffective Create Create an qn SRS SRS —>» ees 4 Requirements. ee Requirements p rioritiz rat",
+      "conf": 73,
+      "left": 32,
+      "top": 393,
+      "width": 1511,
+      "height": 55,
+      "label_original": "FR",
+      "score_original": 1.0,
+      "label_corrected": "FR",
+      "score_corrected": 1.0,
+      "token_corrections": [
+        [
+          "Implement",
+          "Implement",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Control",
+          "Control",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Version",
+          "Version",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "E",
+          "E",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Effective",
+          "Effective",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "ffective",
+          "ffective",
+          false,
+          [
+            "best_candidate:effective",
+            "best_score:0.568",
+            "orig_score:0.600"
+          ]
+        ],
+        [
+          "Create",
+          "Create",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Create",
+          "Create",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "an",
+          "an",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "qn",
+          "qn",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "SRS",
+          "SRS",
+          false,
+          [
+            "best_candidate:ss",
+            "best_score:0.524",
+            "orig_score:0.603"
+          ]
+        ],
+        [
+          "SRS",
+          "SRS",
+          false,
+          [
+            "best_candidate:ss",
+            "best_score:0.524",
+            "orig_score:0.603"
+          ]
+        ],
+        [
+          "ees",
+          "ees",
+          false,
+          [
+            "best_candidate:es",
+            "best_score:0.514",
+            "orig_score:0.600"
+          ]
+        ],
+        [
+          "4",
+          "4",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "Requirements",
+          "Requirements",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "ee",
+          "ee",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Requirements",
+          "Requirements",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "p",
+          "p",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "rioritiz",
+          "rioritiz",
+          false,
+          [
+            "best_candidate:prioritize",
+            "best_score:0.533",
+            "orig_score:0.600"
+          ]
+        ],
+        [
+          "rat",
+          "rat",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Z a Document \\ \\",
+      "corrected_text": "Z a Document \\ \\",
+      "conf": 70,
+      "left": 501,
+      "top": 479,
+      "width": 578,
+      "height": 92,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Z",
+          "Z",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Document",
+          "Document",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Include Clarity C Visuals V a al for Collaborate Validate Validate and are",
+      "corrected_text": "Include Clarity C Visuals V a al for Collaborate Validate Validate and are",
+      "conf": 88,
+      "left": 119,
+      "top": 715,
+      "width": 1343,
+      "height": 50,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Include",
+          "Include",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Clarity",
+          "Clarity",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "C",
+          "C",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Visuals",
+          "Visuals",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "V",
+          "V",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "al",
+          "al",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "for",
+          "for",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Collaborate",
+          "Collaborate",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Validate",
+          "Validate",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Validate",
+          "Validate",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "and",
+          "and",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "are",
+          "are",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "ell Ee",
+      "corrected_text": "ell Ee",
+      "conf": 35,
+      "left": 203,
+      "top": 857,
+      "width": 133,
+      "height": 13,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "ell",
+          "ell",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Ee",
+          "Ee",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    }
+  ],
+  "fr_list": [
+    "Implement Control Version ==> E Effective ffective Create Create an qn SRS SRS —>» ees 4 Requirements. ee Requirements p rioritiz rat"
+  ],
+  "nfr_list": [
+    "qe Understand the Use F a Aa St andar d | Write ree Clear and",
+    "Stakeholders orma Concise",
+    "Requirements",
+    "\\ f",
+    "Z a Document \\ \\",
+    "Include Clarity C Visuals V a al for Collaborate Validate Validate and are",
+    "ell Ee"
+  ],
+  "processed_at": "2025-11-17T09:12:47.311490Z"
+}

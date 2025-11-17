@@ -1,8 +1,220 @@
 {
-  "image_filename": "159_png.rf.62b18c3bcdf4e0e9baa1de3d81f433ff.png",
-  "original_text": "Hotel Reservation System\nGenerate reports\nL. Manage\nO rooms Trae ccextend>> Hotel Admin\n.\nCustomer Comm)",
-  "cleaned_text": "Hotel Reservation System Generate reports L. Manage O rooms Trae ccextend>> Hotel Admin . Customer Comm)",
-  "predicted_label": "NFR",
-  "explanation": "This requirement is classified as a Non-Functional Requirement (NFR). It specifies a quality or performance constraint rather than a specific behavior. Suggested targets to record: latency, throughput, reliability, and availability. Example derived NFRs: \n- Notification delivered within 2 seconds\n- System handles 100 events per minute",
-  "processed_at": "2025-11-16T17:36:56.222803Z"
+  "image": "159_png.rf.62b18c3bcdf4e0e9baa1de3d81f433ff.png",
+  "lines": [
+    {
+      "original_text": "Hotel Reservation System",
+      "corrected_text": "Hotel Reservation System",
+      "conf": 96,
+      "left": 236,
+      "top": 59,
+      "width": 275,
+      "height": 23,
+      "label_original": "FR",
+      "score_original": 0.8,
+      "label_corrected": "FR",
+      "score_corrected": 0.8,
+      "token_corrections": [
+        [
+          "Hotel",
+          "Hotel",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Reservation",
+          "Reservation",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "System",
+          "System",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Generate reports",
+      "corrected_text": "Generate reports",
+      "conf": 96,
+      "left": 1035,
+      "top": 240,
+      "width": 179,
+      "height": 23,
+      "label_original": "FR",
+      "score_original": 1.9,
+      "label_corrected": "FR",
+      "score_corrected": 1.9,
+      "token_corrections": [
+        [
+          "Generate",
+          "Generate",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "reports",
+          "reports",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "C) 4 ~ Manage rooms Hotel Admin",
+      "corrected_text": "C) 4 ~ Manage rooms Hotel Admin",
+      "conf": 83,
+      "left": 56,
+      "top": 395,
+      "width": 1523,
+      "height": 85,
+      "label_original": "FR",
+      "score_original": 0.8,
+      "label_corrected": "FR",
+      "score_corrected": 0.8,
+      "token_corrections": [
+        [
+          "C",
+          "C",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "4",
+          "4",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "Manage",
+          "Manage",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "rooms",
+          "rooms",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Hotel",
+          "Hotel",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Admin",
+          "Admin",
+          false,
+          [
+            "best_candidate:amin",
+            "best_score:0.533",
+            "orig_score:0.628"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Upgrade room",
+      "corrected_text": "Upgrade room",
+      "conf": 95,
+      "left": 888,
+      "top": 500,
+      "width": 152,
+      "height": 27,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Upgrade",
+          "Upgrade",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "room",
+          "room",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Customer US om",
+      "corrected_text": "Customer US om",
+      "conf": 78,
+      "left": 22,
+      "top": 556,
+      "width": 103,
+      "height": 20,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Customer",
+          "Customer",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "US",
+          "US",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "om",
+          "om",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    }
+  ],
+  "fr_list": [
+    "Hotel Reservation System",
+    "Generate reports",
+    "C) 4 ~ Manage rooms Hotel Admin"
+  ],
+  "nfr_list": [
+    "Upgrade room",
+    "Customer US om"
+  ],
+  "processed_at": "2025-11-17T09:11:56.396076Z"
 }

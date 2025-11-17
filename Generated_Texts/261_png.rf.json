@@ -1,8 +1,353 @@
 {
-  "image_filename": "261_png.rf.a2a37bae2a4de427ffe1578dc1f9b17f.png",
-  "original_text": "Home Security System\nInstall new\ncameras\nReceive alerts\nO ©\na Remove camera >\n| Dispatch\nHomeowner responses Emergency services\nActivate camera\n7 Alert personnel\n<<extends>>,.-*\"\nContact police }*”” i\n/<sincludes>>\nDeter\nintruders Detect threats\nSecurity system",
-  "cleaned_text": "Home Security System Install new cameras Receive alerts O © a Remove camera > | Dispatch Homeowner responses Emergency services Activate camera 7 Alert personnel <<extends>>,.-*\" Contact police }*”” i /<sincludes>> Deter intruders Detect threats Security system",
-  "predicted_label": "FR",
-  "explanation": "This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: \"Home Security System Install new cameras Receive alerts O © a Remove camera > | Dispatch Homeowner responses Emergency services Activate camera 7 Alert personnel <<extends>>,\". Suggested representation: actor → action → system response. Example derived FRs: \n- Actor gets notification\n- System sends alert\n- System logs the event",
-  "processed_at": "2025-11-16T17:37:05.260114Z"
+  "image": "261_png.rf.a2a37bae2a4de427ffe1578dc1f9b17f.png",
+  "lines": [
+    {
+      "original_text": "“an, ™~ WX / / x Snes sy. tr vn << “yy",
+      "corrected_text": "“an, ™~ WX / / x Snes sy. tr vn << “yy",
+      "conf": 38,
+      "left": 285,
+      "top": 0,
+      "width": 721,
+      "height": 106,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "an",
+          "an",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "WX",
+          "WX",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "x",
+          "x",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Snes",
+          "Snes",
+          false,
+          [
+            "best_candidate:sones",
+            "best_score:0.533",
+            "orig_score:0.616"
+          ]
+        ],
+        [
+          "sy",
+          "sy",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "tr",
+          "tr",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "vn",
+          "vn",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "yy",
+          "yy",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "nm . 6 tig",
+      "corrected_text": "nm . 6 tig",
+      "conf": 25,
+      "left": 575,
+      "top": 310,
+      "width": 714,
+      "height": 113,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "nm",
+          "nm",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "6",
+          "6",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "tig",
+          "tig",
+          false,
+          [
+            "best_candidate:twig",
+            "best_score:0.514",
+            "orig_score:0.609"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Vea Ns ea. .",
+      "corrected_text": "Vea Ns ea. .",
+      "conf": 32,
+      "left": 483,
+      "top": 436,
+      "width": 694,
+      "height": 124,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Vea",
+          "Vea",
+          false,
+          [
+            "best_candidate:vera",
+            "best_score:0.514",
+            "orig_score:0.606"
+          ]
+        ],
+        [
+          "Ns",
+          "Ns",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "ea",
+          "ea",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "i. C)",
+      "corrected_text": "i. C)",
+      "conf": 45,
+      "left": 633,
+      "top": 639,
+      "width": 959,
+      "height": 92,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "i",
+          "i",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "C",
+          "C",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "ox x = _ ee Sa wer = a “Sl",
+      "corrected_text": "ox x = _ ee Sa wer = a “Sl",
+      "conf": 33,
+      "left": 457,
+      "top": 741,
+      "width": 1132,
+      "height": 147,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "ox",
+          "ox",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "x",
+          "x",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "_",
+          "_",
+          false,
+          [
+            "not_word"
+          ]
+        ],
+        [
+          "ee",
+          "ee",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Sa",
+          "Sa",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "wer",
+          "wer",
+          false,
+          [
+            "best_candidate:wert",
+            "best_score:0.514",
+            "orig_score:0.600"
+          ]
+        ],
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Sl",
+          "Sl",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "st Cn) Pea, |",
+      "corrected_text": "st Cn) Pea, |",
+      "conf": 32,
+      "left": 236,
+      "top": 925,
+      "width": 752,
+      "height": 218,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "st",
+          "st",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Cn",
+          "Cn",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Pea",
+          "Pea",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "“a,",
+      "corrected_text": "“a,",
+      "conf": 11,
+      "left": 236,
+      "top": 1159,
+      "width": 172,
+      "height": 124,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    }
+  ],
+  "fr_list": [],
+  "nfr_list": [
+    "“an, ™~ WX / / x Snes sy. tr vn << “yy",
+    "nm . 6 tig",
+    "Vea Ns ea. .",
+    "i. C)",
+    "ox x = _ ee Sa wer = a “Sl",
+    "st Cn) Pea, |",
+    "“a,"
+  ],
+  "processed_at": "2025-11-17T09:12:34.821954Z"
 }

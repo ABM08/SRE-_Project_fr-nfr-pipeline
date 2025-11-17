@@ -1,17 +1,93 @@
-Original Text:
-Home Security System Install new cameras Receive alerts O © a Remove camera > | Dispatch Homeowner responses Emergency services Activate camera 7 Alert personnel <<extends>>,.-*" Contact police }*”” i /<<includes>> ; Detect Deter intruders threats Security system
+Original Lines (OCR):
+“an, 7 w Snes sy. tr vn << “yy
+om
+con Ct ey. tig
+“eta Vea Seong %, ea.
+“ey ha "ts, Sa \ |
+Mery Sa = ; on a > Peon . %e,
+Pe, 3 ) hey a ag ls. |
+st “a,
 
-Functional Requirements (FR):
-- Actor gets notification
-- System sends alert
-- System logs the event
+Corrected Lines (after spell/fuzzy correction):
+“an, 7 w Snes sy. tr vn << “yy
+om
+con Ct ey. tig
+“eta Vea Seong %, ea.
+“ey ha "ts, Sa \ |
+Mery Sa = ; on a > Peon . %e,
+Pe, 3 ) hey a ag ls. |
+st “a,
 
-Non-Functional Requirements (NFR):
-- Notification delivered within 2 seconds
-- System handles 100 events per minute
+Functional Requirements (FR) [from corrected text]:
+(none detected)
 
-Generated Explanation:
-This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: "Home Security System Install new cameras Receive alerts O © a Remove camera > | Dispatch Homeowner responses Emergency services Activate camera 7 Alert personnel <<extends>>,". Suggested representation: actor → action → system response. Example derived FRs: 
-- Actor gets notification
-- System sends alert
-- System logs the event
+Non-Functional Requirements (NFR) [from corrected text]:
+- “an, 7 w Snes sy. tr vn << “yy
+- om
+- con Ct ey. tig
+- “eta Vea Seong %, ea.
+- “ey ha "ts, Sa \ |
+- Mery Sa = ; on a > Peon . %e,
+- Pe, 3 ) hey a ag ls. |
+- st “a,
+
+Corrections detail (original -> corrected) and reasons:
+ORIG: “an, 7 w Snes sy. tr vn << “yy
+CORR: “an, 7 w Snes sy. tr vn << “yy
+  token: 'an' -> 'an' changed=False reasons=['too_short']
+  token: '7' -> '7' changed=False reasons=['not_word']
+  token: 'w' -> 'w' changed=False reasons=['too_short']
+  token: 'Snes' -> 'Snes' changed=False reasons=['best_candidate:sones', 'best_score:0.533', 'orig_score:0.616']
+  token: 'sy' -> 'sy' changed=False reasons=['too_short']
+  token: 'tr' -> 'tr' changed=False reasons=['too_short']
+  token: 'vn' -> 'vn' changed=False reasons=['too_short']
+  token: 'yy' -> 'yy' changed=False reasons=['too_short']
+
+ORIG: om
+CORR: om
+  token: 'om' -> 'om' changed=False reasons=['too_short']
+
+ORIG: con Ct ey. tig
+CORR: con Ct ey. tig
+  token: 'con' -> 'con' changed=False reasons=['in_dictionary_after_map']
+  token: 'Ct' -> 'Ct' changed=False reasons=['too_short']
+  token: 'ey' -> 'ey' changed=False reasons=['too_short']
+  token: 'tig' -> 'tig' changed=False reasons=['best_candidate:twig', 'best_score:0.514', 'orig_score:0.609']
+
+ORIG: “eta Vea Seong %, ea.
+CORR: “eta Vea Seong %, ea.
+  token: 'eta' -> 'eta' changed=False reasons=['in_dictionary_after_map']
+  token: 'Vea' -> 'Vea' changed=False reasons=['best_candidate:vera', 'best_score:0.514', 'orig_score:0.606']
+  token: 'Seong' -> 'Seong' changed=False reasons=['best_candidate:sejong', 'best_score:0.545', 'orig_score:0.622']
+  token: 'ea' -> 'ea' changed=False reasons=['too_short']
+
+ORIG: “ey ha "ts, Sa \ |
+CORR: “ey ha "ts, Sa \ |
+  token: 'ey' -> 'ey' changed=False reasons=['too_short']
+  token: 'ha' -> 'ha' changed=False reasons=['too_short']
+  token: 'ts' -> 'ts' changed=False reasons=['too_short']
+  token: 'Sa' -> 'Sa' changed=False reasons=['too_short']
+
+ORIG: Mery Sa = ; on a > Peon . %e,
+CORR: Mery Sa = ; on a > Peon . %e,
+  token: 'Mery' -> 'Mery' changed=False reasons=['best_candidate:merry', 'best_score:0.533', 'orig_score:0.603']
+  token: 'Sa' -> 'Sa' changed=False reasons=['too_short']
+  token: 'on' -> 'on' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'Peon' -> 'Peon' changed=False reasons=['in_dictionary_after_map']
+  token: 'e' -> 'e' changed=False reasons=['too_short']
+
+ORIG: Pe, 3 ) hey a ag ls. |
+CORR: Pe, 3 ) hey a ag ls. |
+  token: 'Pe' -> 'Pe' changed=False reasons=['too_short']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: 'hey' -> 'hey' changed=False reasons=['in_dictionary_after_map']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'ag' -> 'ag' changed=False reasons=['too_short']
+  token: 'ls' -> 'ls' changed=False reasons=['too_short']
+
+ORIG: st “a,
+CORR: st “a,
+  token: 'st' -> 'st' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+

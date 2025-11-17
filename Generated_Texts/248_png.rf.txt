@@ -1,17 +1,159 @@
-Original Text:
-O iY Admin Flight Reservation System Generate reporis Schedule flights Browse flights View details | oy 5 ia . Passenger
+Original Lines (OCR):
+= O) ed 3 S na 2
+= a 8)
+= © 2
+> s
+< o
+oO o
+2 os 3
+a a = ©
+© o 2 G)
+2 ©
+o —
+mr o
+=>
+a =
+i)
+=
+= a
+I a cy.
+3, 2 5 4
 
-Functional Requirements (FR):
-- Actor gets notification
-- System sends alert
-- System logs the event
+Corrected Lines (after spell/fuzzy correction):
+= O) ed 3 S na 2
+= a 8)
+= © 2
+> s
+< o
+oO o
+2 os 3
+a a = ©
+© o 2 G)
+2 ©
+o —
+mr o
+=>
+a =
+i)
+=
+= a
+I a cy.
+3, 2 5 4
 
-Non-Functional Requirements (NFR):
-- Notification delivered within 2 seconds
-- System handles 100 events per minute
+Functional Requirements (FR) [from corrected text]:
+(none detected)
 
-Generated Explanation:
-This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: "O iY Admin Flight Reservation System Generate reporis Schedule flights Browse flights View details | oy 5 ia". Suggested representation: actor → action → system response. Example derived FRs: 
-- Actor gets notification
-- System sends alert
-- System logs the event
+Non-Functional Requirements (NFR) [from corrected text]:
+- = O) ed 3 S na 2
+- = a 8)
+- = © 2
+- > s
+- < o
+- oO o
+- 2 os 3
+- a a = ©
+- © o 2 G)
+- 2 ©
+- o —
+- mr o
+- =>
+- a =
+- i)
+- =
+- = a
+- I a cy.
+- 3, 2 5 4
+
+Corrections detail (original -> corrected) and reasons:
+ORIG: = O) ed 3 S na 2
+CORR: = O) ed 3 S na 2
+  token: 'O' -> 'O' changed=False reasons=['too_short']
+  token: 'ed' -> 'ed' changed=False reasons=['too_short']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: 'S' -> 'S' changed=False reasons=['too_short']
+  token: 'na' -> 'na' changed=False reasons=['too_short']
+  token: '2' -> '2' changed=False reasons=['not_word']
+
+ORIG: = a 8)
+CORR: = a 8)
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: '8' -> '8' changed=False reasons=['not_word']
+
+ORIG: = © 2
+CORR: = © 2
+  token: '2' -> '2' changed=False reasons=['not_word']
+
+ORIG: > s
+CORR: > s
+  token: 's' -> 's' changed=False reasons=['too_short']
+
+ORIG: < o
+CORR: < o
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+
+ORIG: oO o
+CORR: oO o
+  token: 'oO' -> 'oO' changed=False reasons=['too_short']
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+
+ORIG: 2 os 3
+CORR: 2 os 3
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: 'os' -> 'os' changed=False reasons=['too_short']
+  token: '3' -> '3' changed=False reasons=['not_word']
+
+ORIG: a a = ©
+CORR: a a = ©
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+
+ORIG: © o 2 G)
+CORR: © o 2 G)
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: 'G' -> 'G' changed=False reasons=['too_short']
+
+ORIG: 2 ©
+CORR: 2 ©
+  token: '2' -> '2' changed=False reasons=['not_word']
+
+ORIG: o —
+CORR: o —
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+
+ORIG: mr o
+CORR: mr o
+  token: 'mr' -> 'mr' changed=False reasons=['too_short']
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+
+ORIG: =>
+CORR: =>
+
+ORIG: a =
+CORR: a =
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+
+ORIG: i)
+CORR: i)
+  token: 'i' -> 'i' changed=False reasons=['too_short']
+
+ORIG: =
+CORR: =
+
+ORIG: = a
+CORR: = a
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+
+ORIG: I a cy.
+CORR: I a cy.
+  token: 'I' -> 'I' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'cy' -> 'cy' changed=False reasons=['too_short']
+
+ORIG: 3, 2 5 4
+CORR: 3, 2 5 4
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: '5' -> '5' changed=False reasons=['not_word']
+  token: '4' -> '4' changed=False reasons=['not_word']
+

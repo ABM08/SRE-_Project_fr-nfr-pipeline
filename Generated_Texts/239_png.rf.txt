@@ -1,16 +1,153 @@
-Original Text:
-Course Registration System Student | <cincludes>> sy Verify student details “ I ' Drop course Admin > Fone Programme Remove courses Set programme Distribute timetables
+Original Lines (OCR):
+9
+= G
+© a
+A) 2, fra] =
+oe 3 Sy 9 oS 2 Oo 3 Ss
+3 3 8 3 = 3
+© 5 8 © a © 6 o
+3
+ae A
+%
+9 <
+8 3 > = g
+@ = < a wo Ee
+3 @ 8 = i=; fey g Be
+© G © =. a
+o oO By oO
 
-Functional Requirements (FR):
-- Actor gets notification
-- System sends alert
-- System logs the event
+Corrected Lines (after spell/fuzzy correction):
+9
+= G
+© a
+A) 2, fra] =
+oe 3 Sy 9 oS 2 Oo 3 Ss
+3 3 8 3 = 3
+© 5 8 © a © 6 o
+3
+ae A
+%
+9 <
+8 3 > = g
+@ = < a wo Ee
+3 @ 8 = i=; fey g Be
+© G © =. a
+o oO By oO
 
-Non-Functional Requirements (NFR):
-- Notification delivered within 2 seconds
-- System handles 100 events per minute
+Functional Requirements (FR) [from corrected text]:
+(none detected)
 
-Generated Explanation:
-This requirement is classified as a Non-Functional Requirement (NFR). It specifies a quality or performance constraint rather than a specific behavior. Suggested targets to record: latency, throughput, reliability, and availability. Example derived NFRs: 
-- Notification delivered within 2 seconds
-- System handles 100 events per minute
+Non-Functional Requirements (NFR) [from corrected text]:
+- 9
+- = G
+- © a
+- A) 2, fra] =
+- oe 3 Sy 9 oS 2 Oo 3 Ss
+- 3 3 8 3 = 3
+- © 5 8 © a © 6 o
+- 3
+- ae A
+- %
+- 9 <
+- 8 3 > = g
+- @ = < a wo Ee
+- 3 @ 8 = i=; fey g Be
+- © G © =. a
+- o oO By oO
+
+Corrections detail (original -> corrected) and reasons:
+ORIG: 9
+CORR: 9
+  token: '9' -> '9' changed=False reasons=['not_word']
+
+ORIG: = G
+CORR: = G
+  token: 'G' -> 'G' changed=False reasons=['too_short']
+
+ORIG: © a
+CORR: © a
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+
+ORIG: A) 2, fra] =
+CORR: A) 2, fra] =
+  token: 'A' -> 'A' changed=False reasons=['too_short']
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: 'fra' -> 'fra' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: oe 3 Sy 9 oS 2 Oo 3 Ss
+CORR: oe 3 Sy 9 oS 2 Oo 3 Ss
+  token: 'oe' -> 'oe' changed=False reasons=['too_short']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: 'Sy' -> 'Sy' changed=False reasons=['too_short']
+  token: '9' -> '9' changed=False reasons=['not_word']
+  token: 'oS' -> 'oS' changed=False reasons=['too_short']
+  token: '2' -> '2' changed=False reasons=['not_word']
+  token: 'Oo' -> 'Oo' changed=False reasons=['too_short']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: 'Ss' -> 'Ss' changed=False reasons=['too_short']
+
+ORIG: 3 3 8 3 = 3
+CORR: 3 3 8 3 = 3
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: '8' -> '8' changed=False reasons=['not_word']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: '3' -> '3' changed=False reasons=['not_word']
+
+ORIG: © 5 8 © a © 6 o
+CORR: © 5 8 © a © 6 o
+  token: '5' -> '5' changed=False reasons=['not_word']
+  token: '8' -> '8' changed=False reasons=['not_word']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: '6' -> '6' changed=False reasons=['not_word']
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+
+ORIG: 3
+CORR: 3
+  token: '3' -> '3' changed=False reasons=['not_word']
+
+ORIG: ae A
+CORR: ae A
+  token: 'ae' -> 'ae' changed=False reasons=['too_short']
+  token: 'A' -> 'A' changed=False reasons=['too_short']
+
+ORIG: %
+CORR: %
+
+ORIG: 9 <
+CORR: 9 <
+  token: '9' -> '9' changed=False reasons=['not_word']
+
+ORIG: 8 3 > = g
+CORR: 8 3 > = g
+  token: '8' -> '8' changed=False reasons=['not_word']
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: 'g' -> 'g' changed=False reasons=['too_short']
+
+ORIG: @ = < a wo Ee
+CORR: @ = < a wo Ee
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'wo' -> 'wo' changed=False reasons=['too_short']
+  token: 'Ee' -> 'Ee' changed=False reasons=['too_short']
+
+ORIG: 3 @ 8 = i=; fey g Be
+CORR: 3 @ 8 = i=; fey g Be
+  token: '3' -> '3' changed=False reasons=['not_word']
+  token: '8' -> '8' changed=False reasons=['not_word']
+  token: 'i' -> 'i' changed=False reasons=['too_short']
+  token: 'fey' -> 'fey' changed=False reasons=['in_dictionary_after_map']
+  token: 'g' -> 'g' changed=False reasons=['too_short']
+  token: 'Be' -> 'Be' changed=False reasons=['too_short']
+
+ORIG: © G © =. a
+CORR: © G © =. a
+  token: 'G' -> 'G' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+
+ORIG: o oO By oO
+CORR: o oO By oO
+  token: 'o' -> 'o' changed=False reasons=['too_short']
+  token: 'oO' -> 'oO' changed=False reasons=['too_short']
+  token: 'By' -> 'By' changed=False reasons=['too_short']
+  token: 'oO' -> 'oO' changed=False reasons=['too_short']
+

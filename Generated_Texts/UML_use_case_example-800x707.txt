@@ -1,0 +1,95 @@
+Original Lines (OCR):
+Online Shopping System
+A uthentication uthenticatic <Service>> <Service>:
+<<include>s
+~ Make
+Purchase Purchase
+Customer l I <<include>> Identity Provider
+mM 4
+; Checkout Complete LZ NJ | | Credit Payment Service Servic
+PayPal P Pp
+
+Corrected Lines (after spell/fuzzy correction):
+Online Shopping System
+A uthentication uthenticatic <Service>> <Service>:
+<<include>s
+~ Make
+Purchase Purchase
+Customer l I <<include>> Identity Provider
+mM 4
+; Checkout Complete LZ NJ | | Credit Payment Service Servic
+PayPal P Pp
+
+Functional Requirements (FR) [from corrected text]:
+- Online Shopping System
+
+Non-Functional Requirements (NFR) [from corrected text]:
+- A uthentication uthenticatic <Service>> <Service>:
+- <<include>s
+- ~ Make
+- Purchase Purchase
+- Customer l I <<include>> Identity Provider
+- mM 4
+- ; Checkout Complete LZ NJ | | Credit Payment Service Servic
+- PayPal P Pp
+
+Corrections detail (original -> corrected) and reasons:
+ORIG: Online Shopping System
+CORR: Online Shopping System
+  token: 'Online' -> 'Online' changed=False reasons=['in_dictionary_after_map']
+  token: 'Shopping' -> 'Shopping' changed=False reasons=['in_dictionary_after_map']
+  token: 'System' -> 'System' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: A uthentication uthenticatic <Service>> <Service>:
+CORR: A uthentication uthenticatic <Service>> <Service>:
+  token: 'A' -> 'A' changed=False reasons=['too_short']
+  token: 'uthentication' -> 'uthentication' changed=False reasons=['best_candidate:authentication', 'best_score:0.578', 'orig_score:0.603']
+  token: 'uthenticatic' -> 'uthenticatic' changed=False reasons=['no_candidates']
+  token: 'Service' -> 'Service' changed=False reasons=['in_dictionary_after_map']
+  token: 'Service' -> 'Service' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: <<include>s
+CORR: <<include>s
+  token: 'include' -> 'include' changed=False reasons=['in_dictionary_after_map']
+  token: 's' -> 's' changed=False reasons=['too_short']
+
+ORIG: ~ Make
+CORR: ~ Make
+  token: 'Make' -> 'Make' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: Purchase Purchase
+CORR: Purchase Purchase
+  token: 'Purchase' -> 'Purchase' changed=False reasons=['in_dictionary_after_map']
+  token: 'Purchase' -> 'Purchase' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: Customer l I <<include>> Identity Provider
+CORR: Customer l I <<include>> Identity Provider
+  token: 'Customer' -> 'Customer' changed=False reasons=['in_dictionary_after_map']
+  token: 'l' -> 'l' changed=False reasons=['too_short']
+  token: 'I' -> 'I' changed=False reasons=['too_short']
+  token: 'include' -> 'include' changed=False reasons=['in_dictionary_after_map']
+  token: 'Identity' -> 'Identity' changed=False reasons=['in_dictionary_after_map']
+  token: 'Provider' -> 'Provider' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: mM 4
+CORR: mM 4
+  token: 'mM' -> 'mM' changed=False reasons=['too_short']
+  token: '4' -> '4' changed=False reasons=['not_word']
+
+ORIG: ; Checkout Complete LZ NJ | | Credit Payment Service Servic
+CORR: ; Checkout Complete LZ NJ | | Credit Payment Service Servic
+  token: 'Checkout' -> 'Checkout' changed=False reasons=['in_dictionary_after_map']
+  token: 'Complete' -> 'Complete' changed=False reasons=['in_dictionary_after_map']
+  token: 'LZ' -> 'LZ' changed=False reasons=['too_short']
+  token: 'NJ' -> 'NJ' changed=False reasons=['too_short']
+  token: 'Credit' -> 'Credit' changed=False reasons=['in_dictionary_after_map']
+  token: 'Payment' -> 'Payment' changed=False reasons=['in_dictionary_after_map']
+  token: 'Service' -> 'Service' changed=False reasons=['in_dictionary_after_map']
+  token: 'Servic' -> 'Servic' changed=False reasons=['best_candidate:service', 'best_score:0.560', 'orig_score:0.600']
+
+ORIG: PayPal P Pp
+CORR: PayPal P Pp
+  token: 'PayPal' -> 'PayPal' changed=False reasons=['in_dictionary_after_map']
+  token: 'P' -> 'P' changed=False reasons=['too_short']
+  token: 'Pp' -> 'Pp' changed=False reasons=['too_short']
+

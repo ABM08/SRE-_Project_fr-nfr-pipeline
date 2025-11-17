@@ -1,17 +1,81 @@
-Original Text:
-Household Library System I Add book Household Senter > Retrieve book 7 | . External DB a Store user Create information a room Admin Generate report Delete room
+Original Lines (OCR):
+Household
+t a Nene 1 | Add book
+Household id ss Retrieve book. 7 at i
+= | Create information Store user External E DB [)
+Xi room \
+Admin vin
+Delete room Generate report
 
-Functional Requirements (FR):
-- Actor gets notification
-- System sends alert
-- System logs the event
+Corrected Lines (after spell/fuzzy correction):
+Household
+t a Nene 1 | Add book
+Household id ss Retrieve book. 7 at i
+= | Create information Store user External E DB [)
+Xi room \
+Admin vin
+Delete room Generate report
 
-Non-Functional Requirements (NFR):
-- Notification delivered within 2 seconds
-- System handles 100 events per minute
+Functional Requirements (FR) [from corrected text]:
+- t a Nene 1 | Add book
+- Household id ss Retrieve book. 7 at i
+- = | Create information Store user External E DB [)
+- Admin vin
+- Delete room Generate report
 
-Generated Explanation:
-This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: "Household Library System I Add book Household Senter > Retrieve book 7 |". Suggested representation: actor → action → system response. Example derived FRs: 
-- Actor gets notification
-- System sends alert
-- System logs the event
+Non-Functional Requirements (NFR) [from corrected text]:
+- Household
+- Xi room \
+
+Corrections detail (original -> corrected) and reasons:
+ORIG: Household
+CORR: Household
+  token: 'Household' -> 'Household' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: t a Nene 1 | Add book
+CORR: t a Nene 1 | Add book
+  token: 't' -> 't' changed=False reasons=['too_short']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'Nene' -> 'Nene' changed=False reasons=['best_candidate:sene', 'best_score:0.450', 'orig_score:0.612']
+  token: '1' -> '1' changed=False reasons=['not_word']
+  token: 'Add' -> 'Add' changed=False reasons=['in_dictionary_after_map']
+  token: 'book' -> 'book' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: Household id ss Retrieve book. 7 at i
+CORR: Household id ss Retrieve book. 7 at i
+  token: 'Household' -> 'Household' changed=False reasons=['in_dictionary_after_map']
+  token: 'id' -> 'id' changed=False reasons=['too_short']
+  token: 'ss' -> 'ss' changed=False reasons=['too_short']
+  token: 'Retrieve' -> 'Retrieve' changed=False reasons=['in_dictionary_after_map']
+  token: 'book' -> 'book' changed=False reasons=['in_dictionary_after_map']
+  token: '7' -> '7' changed=False reasons=['not_word']
+  token: 'at' -> 'at' changed=False reasons=['too_short']
+  token: 'i' -> 'i' changed=False reasons=['too_short']
+
+ORIG: = | Create information Store user External E DB [)
+CORR: = | Create information Store user External E DB [)
+  token: 'Create' -> 'Create' changed=False reasons=['in_dictionary_after_map']
+  token: 'information' -> 'information' changed=False reasons=['in_dictionary_after_map']
+  token: 'Store' -> 'Store' changed=False reasons=['in_dictionary_after_map']
+  token: 'user' -> 'user' changed=False reasons=['in_dictionary_after_map']
+  token: 'External' -> 'External' changed=False reasons=['in_dictionary_after_map']
+  token: 'E' -> 'E' changed=False reasons=['too_short']
+  token: 'DB' -> 'DB' changed=False reasons=['too_short']
+
+ORIG: Xi room \
+CORR: Xi room \
+  token: 'Xi' -> 'Xi' changed=False reasons=['too_short']
+  token: 'room' -> 'room' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: Admin vin
+CORR: Admin vin
+  token: 'Admin' -> 'Admin' changed=False reasons=['best_candidate:amin', 'best_score:0.533', 'orig_score:0.628']
+  token: 'vin' -> 'vin' changed=False reasons=['best_candidate:vino', 'best_score:0.514', 'orig_score:0.600']
+
+ORIG: Delete room Generate report
+CORR: Delete room Generate report
+  token: 'Delete' -> 'Delete' changed=False reasons=['in_dictionary_after_map']
+  token: 'room' -> 'room' changed=False reasons=['in_dictionary_after_map']
+  token: 'Generate' -> 'Generate' changed=False reasons=['in_dictionary_after_map']
+  token: 'report' -> 'report' changed=False reasons=['in_dictionary_after_map']
+

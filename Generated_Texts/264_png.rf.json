@@ -1,8 +1,355 @@
 {
-  "image_filename": "264_png.rf.aecc526611dd2f74cede0200f39d8e79.png",
-  "original_text": "Home Security System\nInstall new\ncameras\nReceive alerts\n© ©\na Remove camera >\nHomeowner Dispatch Emergency services\nresponses\nAlert personnel\n<<extends>>,.-\"\"\"\nContact police }*”” i\n/<sincludes>>\nDeter intruders Detect threats\nSecurity system",
-  "cleaned_text": "Home Security System Install new cameras Receive alerts © © a Remove camera > Homeowner Dispatch Emergency services responses Alert personnel <<extends>>,.-\"\"\" Contact police }*”” i /<sincludes>> Deter intruders Detect threats Security system",
-  "predicted_label": "FR",
-  "explanation": "This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: \"Home Security System Install new cameras Receive alerts © © a Remove camera > Homeowner Dispatch Emergency services responses Alert personnel <<extends>>,\". Suggested representation: actor → action → system response. Example derived FRs: \n- Actor gets notification\n- System sends alert\n- System logs the event",
-  "processed_at": "2025-11-16T17:37:06.142654Z"
+  "image": "264_png.rf.aecc526611dd2f74cede0200f39d8e79.png",
+  "lines": [
+    {
+      "original_text": "“an, & Om ue) Ny, Ne, Nass con Snes tr << “yy",
+      "corrected_text": "“an, & Om ue) Ny, Ne, Nass con Snes tr << “yy",
+      "conf": 43,
+      "left": 285,
+      "top": 0,
+      "width": 721,
+      "height": 310,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "an",
+          "an",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Om",
+          "Om",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "ue",
+          "ue",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Ny",
+          "Ny",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Ne",
+          "Ne",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Nass",
+          "Nass",
+          false,
+          [
+            "best_candidate:ass",
+            "best_score:0.514",
+            "orig_score:0.606"
+          ]
+        ],
+        [
+          "con",
+          "con",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "Snes",
+          "Snes",
+          false,
+          [
+            "best_candidate:sones",
+            "best_score:0.533",
+            "orig_score:0.616"
+          ]
+        ],
+        [
+          "tr",
+          "tr",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "yy",
+          "yy",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "ey. on Mey,",
+      "corrected_text": "ey. on Mey,",
+      "conf": 41,
+      "left": 672,
+      "top": 370,
+      "width": 617,
+      "height": 71,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "ey",
+          "ey",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "on",
+          "on",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Mey",
+          "Mey",
+          false,
+          [
+            "best_candidate:me",
+            "best_score:0.499",
+            "orig_score:0.603"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Sct, Sey by %e en, \"e",
+      "corrected_text": "Sct, Sey by %e en, \"e",
+      "conf": 34,
+      "left": 483,
+      "top": 454,
+      "width": 182,
+      "height": 89,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Sct",
+          "Sct",
+          false,
+          [
+            "best_candidate:sect",
+            "best_score:0.514",
+            "orig_score:0.603"
+          ]
+        ],
+        [
+          "Sey",
+          "Sey",
+          false,
+          [
+            "best_candidate:sexy",
+            "best_score:0.514",
+            "orig_score:0.600"
+          ]
+        ],
+        [
+          "by",
+          "by",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "e",
+          "e",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "en",
+          "en",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "e",
+          "e",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Te ha. “tang “ty aN:",
+      "corrected_text": "Te ha. “tang “ty aN:",
+      "conf": 54,
+      "left": 633,
+      "top": 559,
+      "width": 952,
+      "height": 147,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Te",
+          "Te",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "ha",
+          "ha",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "tang",
+          "tang",
+          false,
+          [
+            "in_dictionary_after_map"
+          ]
+        ],
+        [
+          "ty",
+          "ty",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "aN",
+          "aN",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "Sa a a ae “Sl",
+      "corrected_text": "Sa a a ae “Sl",
+      "conf": 33,
+      "left": 426,
+      "top": 744,
+      "width": 1163,
+      "height": 147,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "Sa",
+          "Sa",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "ae",
+          "ae",
+          false,
+          [
+            "too_short"
+          ]
+        ],
+        [
+          "Sl",
+          "Sl",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    },
+    {
+      "original_text": "“a,",
+      "corrected_text": "“a,",
+      "conf": 11,
+      "left": 236,
+      "top": 1159,
+      "width": 172,
+      "height": 124,
+      "label_original": "NFR",
+      "score_original": 0.0,
+      "label_corrected": "NFR",
+      "score_corrected": 0.0,
+      "token_corrections": [
+        [
+          "a",
+          "a",
+          false,
+          [
+            "too_short"
+          ]
+        ]
+      ]
+    }
+  ],
+  "fr_list": [],
+  "nfr_list": [
+    "“an, & Om ue) Ny, Ne, Nass con Snes tr << “yy",
+    "ey. on Mey,",
+    "Sct, Sey by %e en, \"e",
+    "Te ha. “tang “ty aN:",
+    "Sa a a ae “Sl",
+    "“a,"
+  ],
+  "processed_at": "2025-11-17T09:12:36.975538Z"
 }

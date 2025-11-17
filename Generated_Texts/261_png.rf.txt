@@ -1,17 +1,80 @@
-Original Text:
-Home Security System Install new cameras Receive alerts O © a Remove camera > | Dispatch Homeowner responses Emergency services Activate camera 7 Alert personnel <<extends>>,.-*" Contact police }*”” i /<sincludes>> Deter intruders Detect threats Security system
+Original Lines (OCR):
+“an, ™~ WX / / x Snes sy. tr vn << “yy
+nm . 6 tig
+Vea Ns ea. .
+i. C)
+ox x = _ ee Sa wer = a “Sl
+st Cn) Pea, |
+“a,
 
-Functional Requirements (FR):
-- Actor gets notification
-- System sends alert
-- System logs the event
+Corrected Lines (after spell/fuzzy correction):
+“an, ™~ WX / / x Snes sy. tr vn << “yy
+nm . 6 tig
+Vea Ns ea. .
+i. C)
+ox x = _ ee Sa wer = a “Sl
+st Cn) Pea, |
+“a,
 
-Non-Functional Requirements (NFR):
-- Notification delivered within 2 seconds
-- System handles 100 events per minute
+Functional Requirements (FR) [from corrected text]:
+(none detected)
 
-Generated Explanation:
-This requirement is classified as a Functional Requirement (FR). It describes a concrete system behavior or feature: "Home Security System Install new cameras Receive alerts O © a Remove camera > | Dispatch Homeowner responses Emergency services Activate camera 7 Alert personnel <<extends>>,". Suggested representation: actor → action → system response. Example derived FRs: 
-- Actor gets notification
-- System sends alert
-- System logs the event
+Non-Functional Requirements (NFR) [from corrected text]:
+- “an, ™~ WX / / x Snes sy. tr vn << “yy
+- nm . 6 tig
+- Vea Ns ea. .
+- i. C)
+- ox x = _ ee Sa wer = a “Sl
+- st Cn) Pea, |
+- “a,
+
+Corrections detail (original -> corrected) and reasons:
+ORIG: “an, ™~ WX / / x Snes sy. tr vn << “yy
+CORR: “an, ™~ WX / / x Snes sy. tr vn << “yy
+  token: 'an' -> 'an' changed=False reasons=['too_short']
+  token: 'WX' -> 'WX' changed=False reasons=['too_short']
+  token: 'x' -> 'x' changed=False reasons=['too_short']
+  token: 'Snes' -> 'Snes' changed=False reasons=['best_candidate:sones', 'best_score:0.533', 'orig_score:0.616']
+  token: 'sy' -> 'sy' changed=False reasons=['too_short']
+  token: 'tr' -> 'tr' changed=False reasons=['too_short']
+  token: 'vn' -> 'vn' changed=False reasons=['too_short']
+  token: 'yy' -> 'yy' changed=False reasons=['too_short']
+
+ORIG: nm . 6 tig
+CORR: nm . 6 tig
+  token: 'nm' -> 'nm' changed=False reasons=['too_short']
+  token: '6' -> '6' changed=False reasons=['not_word']
+  token: 'tig' -> 'tig' changed=False reasons=['best_candidate:twig', 'best_score:0.514', 'orig_score:0.609']
+
+ORIG: Vea Ns ea. .
+CORR: Vea Ns ea. .
+  token: 'Vea' -> 'Vea' changed=False reasons=['best_candidate:vera', 'best_score:0.514', 'orig_score:0.606']
+  token: 'Ns' -> 'Ns' changed=False reasons=['too_short']
+  token: 'ea' -> 'ea' changed=False reasons=['too_short']
+
+ORIG: i. C)
+CORR: i. C)
+  token: 'i' -> 'i' changed=False reasons=['too_short']
+  token: 'C' -> 'C' changed=False reasons=['too_short']
+
+ORIG: ox x = _ ee Sa wer = a “Sl
+CORR: ox x = _ ee Sa wer = a “Sl
+  token: 'ox' -> 'ox' changed=False reasons=['too_short']
+  token: 'x' -> 'x' changed=False reasons=['too_short']
+  token: '_' -> '_' changed=False reasons=['not_word']
+  token: 'ee' -> 'ee' changed=False reasons=['too_short']
+  token: 'Sa' -> 'Sa' changed=False reasons=['too_short']
+  token: 'wer' -> 'wer' changed=False reasons=['best_candidate:wert', 'best_score:0.514', 'orig_score:0.600']
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+  token: 'Sl' -> 'Sl' changed=False reasons=['too_short']
+
+ORIG: st Cn) Pea, |
+CORR: st Cn) Pea, |
+  token: 'st' -> 'st' changed=False reasons=['too_short']
+  token: 'Cn' -> 'Cn' changed=False reasons=['too_short']
+  token: 'Pea' -> 'Pea' changed=False reasons=['in_dictionary_after_map']
+
+ORIG: “a,
+CORR: “a,
+  token: 'a' -> 'a' changed=False reasons=['too_short']
+
